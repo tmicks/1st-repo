@@ -1,5 +1,7 @@
 # Legacy Work: In-House Activation & Test Checklist
 
+> **Superseded for test execution by `docs/demo-student-test-action-sheet.md` (2026-12-09).** This file remains the reference for automation settings and background findings.
+
 Prepared 2026-12-09. Nothing below has been activated. **🖱️ = you click or approve inside Kajabi.** Everything else is done or verified.
 
 ---

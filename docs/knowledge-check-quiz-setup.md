@@ -9,23 +9,23 @@
 
 > **Why manual entry:** the Kajabi connection cannot create quizzes or assessments (no quiz tools are exposed). Build these in the Kajabi admin. Do **not** add any *File Upload* question.
 
-## Correction to the previous report
+## Status: approved 2026-12-09
 
-The previous report said 16 single-answer questions but listed only 13. Three more questions each have one correct answer and are included here as multiple-choice. They are marked **(added to MC set)** below. Please confirm or move them back to open-answer:
+- **16 MC + 33 open-answer approved.** Savings and Goals Q1, Savings and Goals Q2 and Understanding Credit Q4 are confirmed as multiple choice. They are marked **(confirmed MC)** below. Their question text and correct answers were re-checked against the live lessons on 2026-12-09 and match word for word.
+- **On-page answer keys stay visible** in the Knowledge Check lessons for now.
 
-- Savings and Goals Q1 (emergency fund guideline)
-- Savings and Goals Q2 (“pay yourself first”)
-- Understanding Credit Q4 (hard vs soft inquiry)
-
-## Recommended quiz settings (each quiz)
+## Quiz settings (each quiz)
 
 - **Title:** the lesson title, e.g. `Knowledge Check: Banking`.
-- **Passing grade:** 100% of the multiple-choice questions, with **retakes allowed**. The Knowledge Checks are practice, so students should be able to master them. Open-answer questions are recorded but not scored.
-- **Quizzes with no multiple-choice questions** (Banking, Entrepreneurial Foundations): set them up as open-answer only. They record responses and have no pass/fail.
-- **Attach** each quiz to its Knowledge Check lesson (the lesson ID is given for each quiz). Keep the existing lesson text.
+- **Passing grade: 80%**, with **unlimited retakes**, if Kajabi offers those settings on your plan. I can't confirm the quiz settings through the connection, so check them on the first quiz you build. If Kajabi has no retake setting, quizzes normally allow retaking; confirm this in the Demo Student quiz test.
+- **What 80% means in practice:** only multiple-choice questions are scored, and most quizzes have 1–3 of them. So 80% works out as:
+  - **1 MC question:** must answer it correctly (100%). Applies to Understanding Money, Budgeting, Credit Improvement, Housing, Financial Stability, Starting a Business, Business Financial Management and Business Growth.
+  - **3 MC questions** (Savings and Goals): must get all 3, because 2 of 3 is 67%.
+  - **5 MC questions** (Understanding Credit): 4 of 5 passes.
+  - **0 MC questions** (Banking, Entrepreneurial Foundations): open-answer only, so responses are recorded with no pass/fail.
+- **Open-answer (Paragraph) questions** are recorded for staff review and not scored. Do **not** add any *File Upload* question.
+- **Attach** each quiz to its Knowledge Check lesson (the lesson ID is given for each quiz). Do not edit the lesson text.
 - **Choice order:** enter the choices in the order listed. The correct position already varies.
-
-**One note to decide later:** each Knowledge Check lesson shows its answer key on the same page, so students can see the answers. I left that unchanged to preserve the original instructional design. If you want the quiz scores to measure recall, approve removing or hiding the on-page answers.
 
 ## Totals
 
@@ -116,14 +116,14 @@ The previous report said 16 single-answer questions but listed only 13. Three mo
 
 *STEP 1 — THINK · Module 4: Savings and Financial Goals · lesson ID 2201899268*
 
-**Q1. Multiple choice (added to MC set):** What is a common guideline for a long-term emergency fund?
+**Q1. Multiple choice (confirmed MC):** What is a common guideline for a long-term emergency fund?
 
 - A) Three to six months of essential expenses (after a starter fund).  ✅ **correct**
 - B) One week of income
 - C) One month of essential expenses
 - D) Two years of total income
 
-**Q2. Multiple choice (added to MC set):** What does "pay yourself first" mean?
+**Q2. Multiple choice (confirmed MC):** What does "pay yourself first" mean?
 
 - A) Save whatever is left at the end of the month
 - B) Move money to savings right after payday, before other spending.  ✅ **correct**
@@ -166,7 +166,7 @@ The previous report said 16 single-answer questions but listed only 13. Three mo
 - C) 45%
 - D) 30%.  ✅ **correct**
 
-**Q4. Multiple choice (added to MC set):** What is the difference between a hard and soft inquiry?
+**Q4. Multiple choice (confirmed MC):** What is the difference between a hard and soft inquiry?
 
 - A) Hard inquiries come from credit applications and can affect scores; soft inquiries do not.  ✅ **correct**
 - B) Soft inquiries come from credit applications and can affect scores; hard inquiries do not.
