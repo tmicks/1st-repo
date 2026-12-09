@@ -8,7 +8,17 @@ How staff enroll, support, review and verify in-house students in **The Legacy B
 
 ## 1. Enroll a student
 
-1. In Kajabi, go to **Contacts**. Find the student, or add them with their name and email.
+**Before any real enrollment:** the Demo Student test (section 7) must pass, and the program owner must approve the student list.
+
+**Intake (before Kajabi):**
+- Confirm the student's legal name and the email they will log in with.
+- Confirm their cohort.
+- Record their consent to receive program emails, if your chosen email approach requires it (see `in-house-activation-and-test-checklist.md` §B).
+- Do not collect SSNs, account numbers or financial documents at intake.
+
+**In Kajabi:**
+
+1. Go to **Contacts**. Search by email first to avoid duplicates. Add the student only if they don't already exist.
 2. Open the contact → **Grant Offer** → choose **In-House Enrollment** (a free, private draft offer; it grants The Legacy Blueprint only).
    - Leave Kajabi's "send access email" option **on**, so the student gets the password-setup email.
    - **Never** grant the paid public offer "The Legacy Blueprint" for in-house students. Never publish, link or share the In-House Enrollment offer.
@@ -16,6 +26,16 @@ How staff enroll, support, review and verify in-house students in **The Legacy B
 4. Once the welcome automation is published, these happen automatically:
    - The tags **In-House Student** and **LW Status: Active** are added.
    - The welcome email is sent (login, navigation, expectations, schedule, support).
+5. **Check within 48 hours:**
+   - The contact shows the tags *In-House Student* and *LW Status: Active*.
+   - The student has logged in (the contact's sign-in count is above 0).
+   - If they haven't logged in, contact them in person and walk them through **Forgot password** on the login page.
+6. **Show the student, on their first day:**
+   - how to log in,
+   - where *START HERE → Your Program & Support* is,
+   - the **Mark As Complete** button at the top of each lesson.
+
+**Important:** students added manually start as *not subscribed* to marketing email. Kajabi may skip the automation emails for them. Kajabi's access email and password-reset emails always send. Do not mark a student as subscribed unless their consent is documented.
 
 **Cohort tag naming convention:** `In-House Cohort YYYY-NN`, where YYYY is the start year and NN is the cohort number that year (01, 02, …). Example: `In-House Cohort 2026-01`. Create the tag before the first student of a new cohort is enrolled. Use the same spelling every time.
 
@@ -80,6 +100,22 @@ Students do **not** upload or email deliverables. "Submitting" a step means:
 - **Pause:** add *LW Status: Paused* and remove *LW Status: Active*.
 - **Withdraw:** revoke the *In-House Enrollment* grant from the contact page. Do not delete the contact, and add an admin note.
 
-## 7. Testing new changes
+## 7. Testing procedure
 
-Use the **Demo Student** contact (tag *LW Test Account*) or a staff-owned test email. Never test on a real student.
+Always test with the **Demo Student** contact (tag *LW Test Account*). **Never test on a real student.**
+
+**Full end-to-end test** (before go-live, and after any change to automations, offers or the course): follow `docs/in-house-activation-and-test-checklist.md` §E. In short:
+
+1. All four "In-House:" automations are published.
+2. Grant *In-House Enrollment* to Demo Student, with the access email on.
+3. Check the inbox: the access email arrives; the welcome email arrives or the contact activity log shows why it was skipped.
+4. Check the tags *In-House Student* and *LW Status: Active*.
+5. Log in as Demo Student in a private window. Open START HERE and mark lessons complete.
+6. Mark *Personal Financial Action Plan*, *Financial Stability Action Plan* and *Economic Opportunity Plan* complete.
+7. Check that the three *Lessons Complete* tags and *LW Review: Requested* appear, and that **no Staff Verified tag** was added automatically.
+8. Check the course **Progress** page shows Demo Student's completion.
+9. Once quizzes exist, take one and confirm it was recorded.
+
+**Quick check after a small change:** repeat only the affected steps.
+
+**Record each test:** add an admin note on Demo Student: `YYYY-MM-DD test — pass/fail — what was checked — tester initials`.
