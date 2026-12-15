@@ -1,0 +1,665 @@
+[
+ {
+  "n": 1,
+  "lesson_id": 2201899235,
+  "title": "Welcome to Legacy Work",
+  "file": "lw-lesson-01-2201899235.jpg"
+ },
+ {
+  "n": 2,
+  "lesson_id": 2202629746,
+  "title": "Your Program & Support",
+  "file": "lw-lesson-02-2202629746.jpg"
+ },
+ {
+  "n": 3,
+  "lesson_id": 2201899236,
+  "title": "How The Legacy Blueprint Works",
+  "file": "lw-lesson-03-2201899236.jpg"
+ },
+ {
+  "n": 4,
+  "lesson_id": 2201899237,
+  "title": "Protecting Your Privacy",
+  "file": "lw-lesson-04-2201899237.jpg"
+ },
+ {
+  "n": 5,
+  "lesson_id": 2201899238,
+  "title": "Financial Intelligence Assessment",
+  "file": "lw-lesson-05-2201899238.jpg"
+ },
+ {
+  "n": 6,
+  "lesson_id": 2201899239,
+  "title": "Your Legacy Blueprint Portfolio",
+  "file": "lw-lesson-06-2201899239.jpg"
+ },
+ {
+  "module_id": 2161111452,
+  "title": "START HERE \u2014 Welcome to Legacy Work",
+  "file": "lw-module-2161111452.jpg"
+ },
+ {
+  "module_id": 2161111459,
+  "title": "STEP 1 \u2014 THINK: Financial Literacy",
+  "file": "lw-module-2161111459.jpg"
+ },
+ {
+  "n": 7,
+  "lesson_id": 2201899249,
+  "title": "How Money Works",
+  "file": "lw-lesson-07-2201899249.jpg"
+ },
+ {
+  "n": 8,
+  "lesson_id": 2201899250,
+  "title": "Income and Expenses",
+  "file": "lw-lesson-08-2201899250.jpg"
+ },
+ {
+  "n": 9,
+  "lesson_id": 2201899251,
+  "title": "Needs Versus Wants",
+  "file": "lw-lesson-09-2201899251.jpg"
+ },
+ {
+  "n": 10,
+  "lesson_id": 2201899252,
+  "title": "Financial Decision-Making",
+  "file": "lw-lesson-10-2201899252.jpg"
+ },
+ {
+  "n": 11,
+  "lesson_id": 2201899253,
+  "title": "Knowledge Check: Understanding Money",
+  "file": "lw-lesson-11-2201899253.jpg"
+ },
+ {
+  "module_id": 2161111460,
+  "title": "Module 1: Understanding Money",
+  "file": "lw-module-2161111460.jpg"
+ },
+ {
+  "n": 12,
+  "lesson_id": 2201899254,
+  "title": "Checking and Savings Accounts",
+  "file": "lw-lesson-12-2201899254.jpg"
+ },
+ {
+  "n": 13,
+  "lesson_id": 2201899255,
+  "title": "Direct Deposit",
+  "file": "lw-lesson-13-2201899255.jpg"
+ },
+ {
+  "n": 14,
+  "lesson_id": 2201899256,
+  "title": "Banking Fees",
+  "file": "lw-lesson-14-2201899256.jpg"
+ },
+ {
+  "n": 15,
+  "lesson_id": 2201899257,
+  "title": "Establishing Banking Relationships",
+  "file": "lw-lesson-15-2201899257.jpg"
+ },
+ {
+  "n": 16,
+  "lesson_id": 2201899258,
+  "title": "Knowledge Check: Banking",
+  "file": "lw-lesson-16-2201899258.jpg"
+ },
+ {
+  "module_id": 2161111461,
+  "title": "Module 2: Banking",
+  "file": "lw-module-2161111461.jpg"
+ },
+ {
+  "n": 17,
+  "lesson_id": 2201899259,
+  "title": "Building a Monthly Budget",
+  "file": "lw-lesson-17-2201899259.jpg"
+ },
+ {
+  "n": 18,
+  "lesson_id": 2201899260,
+  "title": "Tracking Expenses",
+  "file": "lw-lesson-18-2201899260.jpg"
+ },
+ {
+  "n": 19,
+  "lesson_id": 2201899261,
+  "title": "Managing Cash Flow",
+  "file": "lw-lesson-19-2201899261.jpg"
+ },
+ {
+  "n": 20,
+  "lesson_id": 2201899262,
+  "title": "Financial Priorities",
+  "file": "lw-lesson-20-2201899262.jpg"
+ },
+ {
+  "n": 21,
+  "lesson_id": 2201899263,
+  "title": "Knowledge Check: Budgeting and Cash Flow",
+  "file": "lw-lesson-21-2201899263.jpg"
+ },
+ {
+  "module_id": 2161111462,
+  "title": "Module 3: Budgeting and Cash Flow",
+  "file": "lw-module-2161111462.jpg"
+ },
+ {
+  "n": 22,
+  "lesson_id": 2201899264,
+  "title": "Emergency Savings",
+  "file": "lw-lesson-22-2201899264.jpg"
+ },
+ {
+  "n": 23,
+  "lesson_id": 2201899265,
+  "title": "Savings Strategies",
+  "file": "lw-lesson-23-2201899265.jpg"
+ },
+ {
+  "n": 24,
+  "lesson_id": 2201899266,
+  "title": "Short- and Long-Term Goals",
+  "file": "lw-lesson-24-2201899266.jpg"
+ },
+ {
+  "n": 25,
+  "lesson_id": 2201899267,
+  "title": "Financial Action Planning",
+  "file": "lw-lesson-25-2201899267.jpg"
+ },
+ {
+  "n": 26,
+  "lesson_id": 2201899268,
+  "title": "Knowledge Check: Savings and Goals",
+  "file": "lw-lesson-26-2201899268.jpg"
+ },
+ {
+  "module_id": 2161111463,
+  "title": "Module 4: Savings and Financial Goals",
+  "file": "lw-module-2161111463.jpg"
+ },
+ {
+  "n": 27,
+  "lesson_id": 2201899269,
+  "title": "THINK Deliverables Checklist",
+  "file": "lw-lesson-27-2201899269.jpg"
+ },
+ {
+  "n": 28,
+  "lesson_id": 2201899270,
+  "title": "Personal Financial Action Plan",
+  "file": "lw-lesson-28-2201899270.jpg"
+ },
+ {
+  "module_id": 2161111464,
+  "title": "THINK Checkpoint: Deliverables",
+  "file": "lw-module-2161111464.jpg"
+ },
+ {
+  "module_id": 2161111470,
+  "title": "STEP 2 \u2014 ESTABLISH: Credit and Housing",
+  "file": "lw-module-2161111470.jpg"
+ },
+ {
+  "n": 29,
+  "lesson_id": 2201899281,
+  "title": "Credit Reports",
+  "file": "lw-lesson-29-2201899281.jpg"
+ },
+ {
+  "n": 30,
+  "lesson_id": 2201899282,
+  "title": "Credit Scores",
+  "file": "lw-lesson-30-2201899282.jpg"
+ },
+ {
+  "n": 31,
+  "lesson_id": 2201899283,
+  "title": "Payment History",
+  "file": "lw-lesson-31-2201899283.jpg"
+ },
+ {
+  "n": 32,
+  "lesson_id": 2201899284,
+  "title": "Credit Utilization",
+  "file": "lw-lesson-32-2201899284.jpg"
+ },
+ {
+  "n": 33,
+  "lesson_id": 2201899285,
+  "title": "Credit Inquiries",
+  "file": "lw-lesson-33-2201899285.jpg"
+ },
+ {
+  "n": 34,
+  "lesson_id": 2201899286,
+  "title": "Understanding Debt",
+  "file": "lw-lesson-34-2201899286.jpg"
+ },
+ {
+  "n": 35,
+  "lesson_id": 2201899287,
+  "title": "Knowledge Check: Understanding Credit",
+  "file": "lw-lesson-35-2201899287.jpg"
+ },
+ {
+  "module_id": 2161111471,
+  "title": "Module 1: Understanding Credit",
+  "file": "lw-module-2161111471.jpg"
+ },
+ {
+  "n": 36,
+  "lesson_id": 2201899288,
+  "title": "Reviewing Your Credit Reports",
+  "file": "lw-lesson-36-2201899288.jpg"
+ },
+ {
+  "n": 37,
+  "lesson_id": 2201899289,
+  "title": "Identifying Potentially Inaccurate or Incomplete Information",
+  "file": "lw-lesson-37-2201899289.jpg"
+ },
+ {
+  "n": 38,
+  "lesson_id": 2201899290,
+  "title": "Understanding Appropriate Dispute Procedures",
+  "file": "lw-lesson-38-2201899290.jpg"
+ },
+ {
+  "n": 39,
+  "lesson_id": 2201899291,
+  "title": "Responsible Credit-Building",
+  "file": "lw-lesson-39-2201899291.jpg"
+ },
+ {
+  "n": 40,
+  "lesson_id": 2201899292,
+  "title": "Developing Your Credit Action Plan",
+  "file": "lw-lesson-40-2201899292.jpg"
+ },
+ {
+  "n": 41,
+  "lesson_id": 2201899293,
+  "title": "Knowledge Check: Credit Improvement",
+  "file": "lw-lesson-41-2201899293.jpg"
+ },
+ {
+  "module_id": 2161111472,
+  "title": "Module 2: Credit Improvement Education",
+  "file": "lw-module-2161111472.jpg"
+ },
+ {
+  "n": 42,
+  "lesson_id": 2201899294,
+  "title": "Choose Your Path: Homebuyer or Leasing Preparation",
+  "file": "lw-lesson-42-2201899294.jpg"
+ },
+ {
+  "n": 43,
+  "lesson_id": 2201899295,
+  "title": "Renting Versus Homeownership",
+  "file": "lw-lesson-43-2201899295.jpg"
+ },
+ {
+  "n": 44,
+  "lesson_id": 2201899296,
+  "title": "Housing Affordability",
+  "file": "lw-lesson-44-2201899296.jpg"
+ },
+ {
+  "n": 45,
+  "lesson_id": 2201899297,
+  "title": "Leasing Preparation",
+  "file": "lw-lesson-45-2201899297.jpg"
+ },
+ {
+  "n": 46,
+  "lesson_id": 2201899298,
+  "title": "First-Time Homebuyer Education",
+  "file": "lw-lesson-46-2201899298.jpg"
+ },
+ {
+  "n": 47,
+  "lesson_id": 2201899299,
+  "title": "Understanding the Mortgage Process",
+  "file": "lw-lesson-47-2201899299.jpg"
+ },
+ {
+  "n": 48,
+  "lesson_id": 2201899300,
+  "title": "Knowledge Check: Housing Positioning",
+  "file": "lw-lesson-48-2201899300.jpg"
+ },
+ {
+  "module_id": 2161111473,
+  "title": "Module 3: Housing Positioning",
+  "file": "lw-module-2161111473.jpg"
+ },
+ {
+  "n": 49,
+  "lesson_id": 2201899301,
+  "title": "Employment and Income Documentation",
+  "file": "lw-lesson-49-2201899301.jpg"
+ },
+ {
+  "n": 50,
+  "lesson_id": 2201899302,
+  "title": "Payroll and Benefits",
+  "file": "lw-lesson-50-2201899302.jpg"
+ },
+ {
+  "n": 51,
+  "lesson_id": 2201899303,
+  "title": "Debt Management",
+  "file": "lw-lesson-51-2201899303.jpg"
+ },
+ {
+  "n": 52,
+  "lesson_id": 2201899304,
+  "title": "Financial Organization",
+  "file": "lw-lesson-52-2201899304.jpg"
+ },
+ {
+  "n": 53,
+  "lesson_id": 2201899305,
+  "title": "Long-Term Stability Planning",
+  "file": "lw-lesson-53-2201899305.jpg"
+ },
+ {
+  "n": 54,
+  "lesson_id": 2201899306,
+  "title": "Knowledge Check: Financial Stability",
+  "file": "lw-lesson-54-2201899306.jpg"
+ },
+ {
+  "module_id": 2161111474,
+  "title": "Module 4: Financial Stability",
+  "file": "lw-module-2161111474.jpg"
+ },
+ {
+  "n": 55,
+  "lesson_id": 2201899307,
+  "title": "ESTABLISH Deliverables Checklist",
+  "file": "lw-lesson-55-2201899307.jpg"
+ },
+ {
+  "n": 56,
+  "lesson_id": 2201899308,
+  "title": "Financial Stability Action Plan",
+  "file": "lw-lesson-56-2201899308.jpg"
+ },
+ {
+  "module_id": 2161111475,
+  "title": "ESTABLISH Checkpoint: Deliverables",
+  "file": "lw-module-2161111475.jpg"
+ },
+ {
+  "module_id": 2161111480,
+  "title": "STEP 3 \u2014 BUILD: Entrepreneurship and Economic Participation",
+  "file": "lw-module-2161111480.jpg"
+ },
+ {
+  "n": 57,
+  "lesson_id": 2201899318,
+  "title": "Identifying Business Opportunities",
+  "file": "lw-lesson-57-2201899318.jpg"
+ },
+ {
+  "n": 58,
+  "lesson_id": 2201899319,
+  "title": "Understanding Customers",
+  "file": "lw-lesson-58-2201899319.jpg"
+ },
+ {
+  "n": 59,
+  "lesson_id": 2201899320,
+  "title": "Business Models",
+  "file": "lw-lesson-59-2201899320.jpg"
+ },
+ {
+  "n": 60,
+  "lesson_id": 2201899321,
+  "title": "Revenue Generation",
+  "file": "lw-lesson-60-2201899321.jpg"
+ },
+ {
+  "n": 61,
+  "lesson_id": 2201899322,
+  "title": "Knowledge Check: Entrepreneurial Foundations",
+  "file": "lw-lesson-61-2201899322.jpg"
+ },
+ {
+  "module_id": 2161111481,
+  "title": "Module 1: Entrepreneurial Foundations",
+  "file": "lw-module-2161111481.jpg"
+ },
+ {
+  "n": 62,
+  "lesson_id": 2201899323,
+  "title": "Business Structure Education",
+  "file": "lw-lesson-62-2201899323.jpg"
+ },
+ {
+  "n": 63,
+  "lesson_id": 2201899324,
+  "title": "EIN and Business Documentation",
+  "file": "lw-lesson-63-2201899324.jpg"
+ },
+ {
+  "n": 64,
+  "lesson_id": 2201899325,
+  "title": "Business Banking",
+  "file": "lw-lesson-64-2201899325.jpg"
+ },
+ {
+  "n": 65,
+  "lesson_id": 2201899326,
+  "title": "Insurance and Compliance Education",
+  "file": "lw-lesson-65-2201899326.jpg"
+ },
+ {
+  "n": 66,
+  "lesson_id": 2201899327,
+  "title": "Knowledge Check: Starting a Business",
+  "file": "lw-lesson-66-2201899327.jpg"
+ },
+ {
+  "module_id": 2161111482,
+  "title": "Module 2: Starting a Business",
+  "file": "lw-module-2161111482.jpg"
+ },
+ {
+  "n": 67,
+  "lesson_id": 2201899328,
+  "title": "Business Credit Education",
+  "file": "lw-lesson-67-2201899328.jpg"
+ },
+ {
+  "n": 68,
+  "lesson_id": 2201899329,
+  "title": "Bookkeeping",
+  "file": "lw-lesson-68-2201899329.jpg"
+ },
+ {
+  "n": 69,
+  "lesson_id": 2201899330,
+  "title": "Invoicing",
+  "file": "lw-lesson-69-2201899330.jpg"
+ },
+ {
+  "n": 70,
+  "lesson_id": 2201899331,
+  "title": "Business Cash Flow",
+  "file": "lw-lesson-70-2201899331.jpg"
+ },
+ {
+  "n": 71,
+  "lesson_id": 2201899332,
+  "title": "Pricing and Estimating",
+  "file": "lw-lesson-71-2201899332.jpg"
+ },
+ {
+  "n": 72,
+  "lesson_id": 2201899333,
+  "title": "Knowledge Check: Business Financial Management",
+  "file": "lw-lesson-72-2201899333.jpg"
+ },
+ {
+  "module_id": 2161111483,
+  "title": "Module 3: Business Credit and Financial Management",
+  "file": "lw-module-2161111483.jpg"
+ },
+ {
+  "n": 73,
+  "lesson_id": 2201899334,
+  "title": "Marketing",
+  "file": "lw-lesson-73-2201899334.jpg"
+ },
+ {
+  "n": 74,
+  "lesson_id": 2201899335,
+  "title": "Customer Development",
+  "file": "lw-lesson-74-2201899335.jpg"
+ },
+ {
+  "n": 75,
+  "lesson_id": 2201899336,
+  "title": "Sales",
+  "file": "lw-lesson-75-2201899336.jpg"
+ },
+ {
+  "n": 76,
+  "lesson_id": 2201899337,
+  "title": "Business Planning",
+  "file": "lw-lesson-76-2201899337.jpg"
+ },
+ {
+  "n": 77,
+  "lesson_id": 2201899338,
+  "title": "Capital and Funding Pathways",
+  "file": "lw-lesson-77-2201899338.jpg"
+ },
+ {
+  "n": 78,
+  "lesson_id": 2201899339,
+  "title": "Knowledge Check: Business Growth",
+  "file": "lw-lesson-78-2201899339.jpg"
+ },
+ {
+  "module_id": 2161111484,
+  "title": "Module 4: Business Growth",
+  "file": "lw-module-2161111484.jpg"
+ },
+ {
+  "n": 79,
+  "lesson_id": 2201899340,
+  "title": "BUILD Deliverables Checklist",
+  "file": "lw-lesson-79-2201899340.jpg"
+ },
+ {
+  "n": 80,
+  "lesson_id": 2201899341,
+  "title": "Economic Opportunity Plan",
+  "file": "lw-lesson-80-2201899341.jpg"
+ },
+ {
+  "module_id": 2161111485,
+  "title": "BUILD Checkpoint: Deliverables",
+  "file": "lw-module-2161111485.jpg"
+ },
+ {
+  "n": 81,
+  "lesson_id": 2201899349,
+  "title": "Important Notice: About This Specialization",
+  "file": "lw-lesson-81-2201899349.jpg"
+ },
+ {
+  "n": 82,
+  "lesson_id": 2201899350,
+  "title": "Clean-Energy Business Opportunities",
+  "file": "lw-lesson-82-2201899350.jpg"
+ },
+ {
+  "n": 83,
+  "lesson_id": 2201899351,
+  "title": "EEP and EEC Program Orientation",
+  "file": "lw-lesson-83-2201899351.jpg"
+ },
+ {
+  "n": 84,
+  "lesson_id": 2201899352,
+  "title": "Contractor Development",
+  "file": "lw-lesson-84-2201899352.jpg"
+ },
+ {
+  "n": 85,
+  "lesson_id": 2201899353,
+  "title": "Business Documentation",
+  "file": "lw-lesson-85-2201899353.jpg"
+ },
+ {
+  "n": 86,
+  "lesson_id": 2201899354,
+  "title": "Capacity Development",
+  "file": "lw-lesson-86-2201899354.jpg"
+ },
+ {
+  "n": 87,
+  "lesson_id": 2201899355,
+  "title": "Business Opportunity Identification",
+  "file": "lw-lesson-87-2201899355.jpg"
+ },
+ {
+  "n": 88,
+  "lesson_id": 2201899356,
+  "title": "Business Capital Pathways",
+  "file": "lw-lesson-88-2201899356.jpg"
+ },
+ {
+  "n": 89,
+  "lesson_id": 2201899357,
+  "title": "Your EEC \u2192 EEP Business Development Roadmap",
+  "file": "lw-lesson-89-2201899357.jpg"
+ },
+ {
+  "module_id": 2161111486,
+  "title": "OPTIONAL SPECIALIZATION \u2014 EEC \u2192 EEP: Clean-Energy Contractor Development",
+  "file": "lw-module-2161111486.jpg"
+ },
+ {
+  "n": 90,
+  "lesson_id": 2201899358,
+  "title": "Assemble Your Legacy Blueprint",
+  "file": "lw-lesson-90-2201899358.jpg"
+ },
+ {
+  "n": 91,
+  "lesson_id": 2201899359,
+  "title": "Progress Review",
+  "file": "lw-lesson-91-2201899359.jpg"
+ },
+ {
+  "n": 92,
+  "lesson_id": 2201899360,
+  "title": "OWN: Your Long-Term Path",
+  "file": "lw-lesson-92-2201899360.jpg"
+ },
+ {
+  "n": 93,
+  "lesson_id": 2201899361,
+  "title": "Continued Support and Follow-Up",
+  "file": "lw-lesson-93-2201899361.jpg"
+ },
+ {
+  "module_id": 2161111487,
+  "title": "COMPLETE YOUR LEGACY BLUEPRINT",
+  "file": "lw-module-2161111487.jpg"
+ }
+]
