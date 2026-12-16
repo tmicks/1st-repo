@@ -11,7 +11,7 @@ Updated 2026-12-16. Covers everything except the 93 lesson photos (see `docs/les
 | "Example Announcement" with filler text | Hidden (not deleted) | Change saved |
 | Member Directory (students could see each other) | Turned off site-wide | Read back: `member_directory_disabled = true` |
 | Student menu link "Member Directory" | Renamed **Get Support**, now goes to /contact. The link was not deleted. | Read back |
-| Lesson comments (75 lessons still set to Visible) | Course theme's comments section set to hidden, which should cover all 93 lessons | Read back: `post_comments.hidden = true`. **Still needs a visual check (below).** |
+| Lesson comments | A course-wide hide was tried; Demo Student still saw the comment box, so it was undone. 75 lessons must be set to Hidden by hand (`docs/lesson-comments-remaining.md`). | Read back; checked visually by the owner |
 | "Your Program & Support" lesson | Removed "Lesson comments may be visible…"; added "use Get Support in the menu" and a line on keeping personal details private | Read back by search |
 | Course placeholder scan | Searched all lessons for "lorem", "TBD" and "coming soon" | No matches |
 
