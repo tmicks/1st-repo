@@ -153,7 +153,7 @@ class FeedbackAndAnswerProtection(unittest.TestCase):
         self.assertEqual(md.count("✅ **correct**"), 36)
         self.assertEqual(md.count("*Explanation:*"), 36)
         for qz in DATA["quizzes"]:
-            self.assertIn(f"## {qz['title']}", md)
+            self.assertIn(f"## Quiz: {qz['title'].split(': ', 1)[1]}", md)
 
 
 if __name__ == "__main__":

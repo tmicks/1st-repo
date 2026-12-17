@@ -216,20 +216,31 @@ def render_setup_markdown(data: dict) -> str:
          "> **Admin only:** this sheet contains the answer key. Don't share it with students.", "",
          f"**12 quizzes · 36 questions · {s['choices_per_question']} choices each · 1 correct answer · "
          f"passing score {s['passing_score_percent']}% ({s['passing_rule']}) · retakes {s['retakes']}.**", "",
+         "## How to add each quiz (approved 2026-12-17)", "",
+         "Kajabi's current course builder adds a quiz as its own item in the course outline (the old "
+         "lesson-level Assessment option isn't on this account). The owner approved adding the 12 quizzes "
+         "as new items, one directly after each Knowledge Check lesson. The course goes from 93 to 105 items. "
+         "No existing lesson is edited, moved or deleted.", "",
+         "1. Products → Courses → **The Legacy Blueprint**.",
+         "2. Open the step, then the module named under each quiz below.",
+         "3. Click **Add content → Quiz** for that module. Title it **Quiz: <topic>** (for example, *Quiz: Understanding Money*).",
+         "4. If the new quiz isn't directly after the module's Knowledge Check lesson, drag it there.",
+         "5. Add the 3 questions as **Multiple choice**. Enter the choices A–D in order and mark the ✅ one as correct.",
+         "6. Apply the settings below, then **publish** the quiz so in-house students can see it.", "",
          "## Settings for every quiz", "",
          "| Requirement | Kajabi setting | Value |", "|---|---|---|",
-         "| Passing score 100% | **Set a passing grade** | On, **100%** |",
+         "| Passing score 100% | **Passing grade** | On, **100%** |",
          "| Allow retakes | Retake option, if shown | Allow, with no limit |",
-         "| Show feedback after submission | **Hide answers on results page** | **Off**, so students see the correct answer after submitting |",
-         "| Explanations | Per-question explanation or feedback field, if your Kajabi has one | Paste the *Explanation* text below |",
+         "| Show feedback after submission | **Hide answers on results page** (if shown) | **Off**, so students see the correct answer after submitting |",
+         "| Explanations | Per-question explanation or feedback field, if shown | Paste the *Explanation* text below |",
          "| Answers hidden before submission | Kajabi shows no answers before submit | No action needed. The on-page Answers lists were removed from all 12 lessons on 2026-12-17 (originals in `quizzes/lesson-body-backup-2026-12-17.json`) |",
-         "| Question type | Multiple choice, one answer | Mark exactly one choice as correct |",
-         "| Don't block lesson completion | **Prevent member from marking quiz as complete without a passing grade** | Off, unless you approve it separately |",
+         "| Don't block students | **Require passing grade to unlock next module** | **Off**, unless you approve it separately |",
          "", "Enter the choices in the order shown (A–D). The position of the correct answer already varies.", ""]
     for qz in data["quizzes"]:
-        L += [f"## {qz['title']}", "",
-              f"*{qz['module']} · lesson ID {qz['lesson_id']} · "
-              f"https://app.kajabi.com/admin/posts/{qz['lesson_id']}/edit*", ""]
+        topic = qz['title'].split(": ", 1)[1]
+        L += [f"## Quiz: {topic}", "",
+              f"*Add to {qz['module']}, directly after the lesson **{qz['title']}** "
+              f"(lesson ID {qz['lesson_id']})*", ""]
         for i, q in enumerate(qz["questions"], 1):
             tag = "" if q["stem_status"] == "verbatim" else f"  *(wording adapted for multiple choice; original: \"{q['original_stem']}\")*"
             L.append(f"**Q{i}. {q['stem']}**{tag}")

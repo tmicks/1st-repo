@@ -5,23 +5,33 @@
 
 **12 quizzes · 36 questions · 4 choices each · 1 correct answer · passing score 100% (3 of 3 correct) · retakes allowed, unlimited.**
 
+## How to add each quiz (approved 2026-12-17)
+
+Kajabi's current course builder adds a quiz as its own item in the course outline (the old lesson-level Assessment option isn't on this account). The owner approved adding the 12 quizzes as new items, one directly after each Knowledge Check lesson. The course goes from 93 to 105 items. No existing lesson is edited, moved or deleted.
+
+1. Products → Courses → **The Legacy Blueprint**.
+2. Open the step, then the module named under each quiz below.
+3. Click **Add content → Quiz** for that module. Title it **Quiz: <topic>** (for example, *Quiz: Understanding Money*).
+4. If the new quiz isn't directly after the module's Knowledge Check lesson, drag it there.
+5. Add the 3 questions as **Multiple choice**. Enter the choices A–D in order and mark the ✅ one as correct.
+6. Apply the settings below, then **publish** the quiz so in-house students can see it.
+
 ## Settings for every quiz
 
 | Requirement | Kajabi setting | Value |
 |---|---|---|
-| Passing score 100% | **Set a passing grade** | On, **100%** |
+| Passing score 100% | **Passing grade** | On, **100%** |
 | Allow retakes | Retake option, if shown | Allow, with no limit |
-| Show feedback after submission | **Hide answers on results page** | **Off**, so students see the correct answer after submitting |
-| Explanations | Per-question explanation or feedback field, if your Kajabi has one | Paste the *Explanation* text below |
+| Show feedback after submission | **Hide answers on results page** (if shown) | **Off**, so students see the correct answer after submitting |
+| Explanations | Per-question explanation or feedback field, if shown | Paste the *Explanation* text below |
 | Answers hidden before submission | Kajabi shows no answers before submit | No action needed. The on-page Answers lists were removed from all 12 lessons on 2026-12-17 (originals in `quizzes/lesson-body-backup-2026-12-17.json`) |
-| Question type | Multiple choice, one answer | Mark exactly one choice as correct |
-| Don't block lesson completion | **Prevent member from marking quiz as complete without a passing grade** | Off, unless you approve it separately |
+| Don't block students | **Require passing grade to unlock next module** | **Off**, unless you approve it separately |
 
 Enter the choices in the order shown (A–D). The position of the correct answer already varies.
 
-## Knowledge Check: Understanding Money
+## Quiz: Understanding Money
 
-*STEP 1 — THINK › Module 1: Understanding Money · lesson ID 2201899253 · https://app.kajabi.com/admin/posts/2201899253/edit*
+*Add to STEP 1 — THINK › Module 1: Understanding Money, directly after the lesson **Knowledge Check: Understanding Money** (lesson ID 2201899253)*
 
 **Q1. What is the difference between gross and net income?**
 
@@ -52,9 +62,9 @@ Enter the choices in the order shown (A–D). The position of the correct answer
 
 <sub>Not used: original Q3: The answer is a list of examples, so it doesn't fit a single correct choice.</sub>
 
-## Knowledge Check: Banking
+## Quiz: Banking
 
-*STEP 1 — THINK › Module 2: Banking · lesson ID 2201899258 · https://app.kajabi.com/admin/posts/2201899258/edit*
+*Add to STEP 1 — THINK › Module 2: Banking, directly after the lesson **Knowledge Check: Banking** (lesson ID 2201899258)*
 
 **Q1. What is the main purpose of a checking account vs. a savings account?**
 
@@ -85,9 +95,9 @@ Enter the choices in the order shown (A–D). The position of the correct answer
 
 <sub>Not used: original Q3: Two-part answer (two fees, plus a way to avoid each) doesn't fit a single correct choice.</sub>
 
-## Knowledge Check: Budgeting and Cash Flow
+## Quiz: Budgeting and Cash Flow
 
-*STEP 1 — THINK › Module 3: Budgeting and Cash Flow · lesson ID 2201899263 · https://app.kajabi.com/admin/posts/2201899263/edit*
+*Add to STEP 1 — THINK › Module 3: Budgeting and Cash Flow, directly after the lesson **Knowledge Check: Budgeting and Cash Flow** (lesson ID 2201899263)*
 
 **Q1. What does the 50/30/20 framework stand for?**
 
@@ -118,9 +128,9 @@ Enter the choices in the order shown (A–D). The position of the correct answer
 
 <sub>Not used: original Q2: The other three test the module's key ideas more directly, and this answer is easier to guess.</sub>
 
-## Knowledge Check: Savings and Goals
+## Quiz: Savings and Goals
 
-*STEP 1 — THINK › Module 4: Savings and Financial Goals · lesson ID 2201899268 · https://app.kajabi.com/admin/posts/2201899268/edit*
+*Add to STEP 1 — THINK › Module 4: Savings and Financial Goals, directly after the lesson **Knowledge Check: Savings and Goals** (lesson ID 2201899268)*
 
 **Q1. What is a common guideline for a long-term emergency fund?**
 
@@ -151,9 +161,9 @@ Enter the choices in the order shown (A–D). The position of the correct answer
 
 <sub>Not used: original Q4: Open-ended reasoning question; the three approved MC questions are kept.</sub>
 
-## Knowledge Check: Understanding Credit
+## Quiz: Understanding Credit
 
-*STEP 2 — ESTABLISH › Module 1: Understanding Credit · lesson ID 2201899287 · https://app.kajabi.com/admin/posts/2201899287/edit*
+*Add to STEP 2 — ESTABLISH › Module 1: Understanding Credit, directly after the lesson **Knowledge Check: Understanding Credit** (lesson ID 2201899287)*
 
 **Q1. Where can you get free credit reports from all three bureaus?**
 
@@ -184,9 +194,9 @@ Enter the choices in the order shown (A–D). The position of the correct answer
 
 <sub>Not used: original Q2: Payment history is also taught in its own lesson; the three kept questions cover more of the module.; original Q4: Approved MC, but the 3-question limit means one more had to go; the kept questions are more practical (safe free source, a calculation, debt-to-income).</sub>
 
-## Knowledge Check: Credit Improvement
+## Quiz: Credit Improvement
 
-*STEP 2 — ESTABLISH › Module 2: Credit Improvement Education · lesson ID 2201899293 · https://app.kajabi.com/admin/posts/2201899293/edit*
+*Add to STEP 2 — ESTABLISH › Module 2: Credit Improvement Education, directly after the lesson **Knowledge Check: Credit Improvement** (lesson ID 2201899293)*
 
 **Q1. Who can you dispute inaccurate information with?**
 
@@ -217,9 +227,9 @@ Enter the choices in the order shown (A–D). The position of the correct answer
 
 <sub>Not used: original Q1: The answer is a list of examples, so it doesn't fit a single correct choice.</sub>
 
-## Knowledge Check: Housing Positioning
+## Quiz: Housing Positioning
 
-*STEP 2 — ESTABLISH › Module 3: Housing Positioning · lesson ID 2201899300 · https://app.kajabi.com/admin/posts/2201899300/edit*
+*Add to STEP 2 — ESTABLISH › Module 3: Housing Positioning, directly after the lesson **Knowledge Check: Housing Positioning** (lesson ID 2201899300)*
 
 **Q1. What common guideline is used for housing affordability?**
 
@@ -250,9 +260,9 @@ Enter the choices in the order shown (A–D). The position of the correct answer
 
 <sub>Not used: original Q2: The answer is a list of examples, so it doesn't fit a single correct choice.</sub>
 
-## Knowledge Check: Financial Stability
+## Quiz: Financial Stability
 
-*STEP 2 — ESTABLISH › Module 4: Financial Stability · lesson ID 2201899306 · https://app.kajabi.com/admin/posts/2201899306/edit*
+*Add to STEP 2 — ESTABLISH › Module 4: Financial Stability, directly after the lesson **Knowledge Check: Financial Stability** (lesson ID 2201899306)*
 
 **Q1. Which choice lists documents commonly used to verify income?**  *(wording adapted for multiple choice; original: "Name three documents commonly used to verify income.")*
 
@@ -283,9 +293,9 @@ Enter the choices in the order shown (A–D). The position of the correct answer
 
 <sub>Not used: original Q4: The answer is a list of examples, so it doesn't fit a single correct choice.</sub>
 
-## Knowledge Check: Entrepreneurial Foundations
+## Quiz: Entrepreneurial Foundations
 
-*STEP 3 — BUILD › Module 1: Entrepreneurial Foundations · lesson ID 2201899322 · https://app.kajabi.com/admin/posts/2201899322/edit*
+*Add to STEP 3 — BUILD › Module 1: Entrepreneurial Foundations, directly after the lesson **Knowledge Check: Entrepreneurial Foundations** (lesson ID 2201899322)*
 
 **Q1. What three things overlap in a strong business opportunity?**
 
@@ -316,9 +326,9 @@ Enter the choices in the order shown (A–D). The position of the correct answer
 
 <sub>Not used: original Q3: The answer is a list of examples, so it doesn't fit a single correct choice.</sub>
 
-## Knowledge Check: Starting a Business
+## Quiz: Starting a Business
 
-*STEP 3 — BUILD › Module 2: Starting a Business · lesson ID 2201899327 · https://app.kajabi.com/admin/posts/2201899327/edit*
+*Add to STEP 3 — BUILD › Module 2: Starting a Business, directly after the lesson **Knowledge Check: Starting a Business** (lesson ID 2201899327)*
 
 **Q1. What is one key difference between a sole proprietorship and an LLC?**
 
@@ -349,9 +359,9 @@ Enter the choices in the order shown (A–D). The position of the correct answer
 
 <sub>Not used: original Q4: The answer is a list of examples, so it doesn't fit a single correct choice.</sub>
 
-## Knowledge Check: Business Financial Management
+## Quiz: Business Financial Management
 
-*STEP 3 — BUILD › Module 3: Business Credit and Financial Management · lesson ID 2201899333 · https://app.kajabi.com/admin/posts/2201899333/edit*
+*Add to STEP 3 — BUILD › Module 3: Business Credit and Financial Management, directly after the lesson **Knowledge Check: Business Financial Management** (lesson ID 2201899333)*
 
 **Q1. How often should you reconcile your books with bank statements?**
 
@@ -382,9 +392,9 @@ Enter the choices in the order shown (A–D). The position of the correct answer
 
 <sub>Not used: original Q1: The answer is a list of examples, so it doesn't fit a single correct choice.</sub>
 
-## Knowledge Check: Business Growth
+## Quiz: Business Growth
 
-*STEP 3 — BUILD › Module 4: Business Growth · lesson ID 2201899339 · https://app.kajabi.com/admin/posts/2201899339/edit*
+*Add to STEP 3 — BUILD › Module 4: Business Growth, directly after the lesson **Knowledge Check: Business Growth** (lesson ID 2201899339)*
 
 **Q1. Complete the message formula: "I help ___ ___ so they can ___."**
 
