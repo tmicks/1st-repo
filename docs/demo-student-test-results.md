@@ -34,3 +34,25 @@ Practise the review flow from the staff runbook:
 1. Review the action plans in person.
 2. Add the matching Staff Verified tags.
 3. Remove Review: Requested.
+
+---
+
+## Knowledge Check quiz test (2026-12-17)
+
+The owner took **Quiz: Understanding Money** while signed in as Demo Student (contact 2755018209). Results are as the owner reported them. Kajabi's API doesn't expose quiz attempts, so they couldn't be read back. Kajabi does show Demo Student active in the student area at 02:51 UTC.
+
+| Check | Expected | Result | Status |
+|---|---|---|---|
+| Attempt 1: answers B, C, A (2 of 3 right) | 67%, not passed | **0%** | ⚠️ Needs a recheck (see below) |
+| Feedback after submitting | Correct answer and explanation shown | No explanations, because none were entered in the quiz | ⚠️ Open: explanations not entered |
+| Retake allowed | Yes | Yes | ✅ |
+| Attempt 2: answers B, C, B | 100%, passed | 100% | ✅ |
+| Quiz: Banking has 3 questions | 3 | 3 | ✅ |
+| Progress page shows the quiz result | Score, attempts, date | Yes | ✅ |
+
+**Possible reasons for the 0% on attempt 1:**
+- The answers picked weren't exactly B, C, A.
+- Kajabi shows 0% for any failed attempt.
+- Q1 or Q2 has its correct answer marked differently in Kajabi.
+
+Attempt 2 scored 100% with B and C on Q1 and Q2, so the third reason is unlikely. To recheck, retake once with B, C, A and see whether it shows 67%.
