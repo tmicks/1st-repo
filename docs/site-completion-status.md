@@ -37,7 +37,7 @@ Updated 2026-12-16. Covers everything except the 93 lesson photos (see `docs/les
 | ✅ Done 2026-12-17: the site title was changed from "Legacywork" to **"LegacyWork"**, read back from Kajabi. The owner chose to keep it without a space. | Settings → Site Details → Site Title |
 | Instructor name and bio are blank (optional) | Settings → Site Details |
 | ✅ Done 2026-12-17 (owner reported): the general access email was pasted and saved. Kajabi's built-in emails can't be read through the API, so this isn't verified from here. Check it the next time access is granted to a test account, or with Kajabi's test-send if available. | Settings → Emails → Member Access / Welcome email |
-| Build the 12 knowledge-check quizzes (80%, unlimited retakes) | Course → each Knowledge Check lesson → Add Assessment (questions in `docs/knowledge-check-quiz-setup.md`) |
+| ✅ Done 2026-12-17: 12 knowledge-check quizzes, 3 questions each, 100% to pass, unlimited retakes, each added as a new item after its Knowledge Check lesson. See `quizzes/kajabi-build-status.md`. | Course outline → Add content → Quiz |
 | Reconnect Kajabi with the "List and add account users" permission | Kajabi connector settings, signed in as Owner/Admin |
 | Confirm that someone reads thinklegacy.info@gmail.com (support and reply-to inbox) | — |
 | 93 lesson photos | Make them with `docs/lesson-image-prompts.md`, upload to the Media Library, then ask Claude to attach them |
