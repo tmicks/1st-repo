@@ -39,7 +39,7 @@ Updated 2026-12-16. Covers everything except the 93 lesson photos (see `docs/les
 | ✅ Done 2026-12-17 (owner reported): the general access email was pasted and saved. Kajabi's built-in emails can't be read through the API, so this isn't verified from here. Check it the next time access is granted to a test account, or with Kajabi's test-send if available. | Settings → Emails → Member Access / Welcome email |
 | ✅ Done 2026-12-17: 12 knowledge-check quizzes, 3 questions each, 100% to pass, unlimited retakes, each added as a new item after its Knowledge Check lesson. See `quizzes/kajabi-build-status.md`. | Course outline → Add content → Quiz |
 | ⏸️ Skipped 2026-12-17 by the owner: reconnect Kajabi with the "List and add account users" permission. The staff audit wasn't done. Staff roles can be checked any time under Kajabi Settings → Users. | Kajabi connector settings, signed in as Owner/Admin |
-| Confirm that someone reads thinklegacy.info@gmail.com (support and reply-to inbox) | — |
+| ✅ Confirmed 2026-12-17 by the owner: the support and reply-to inbox (thinklegacy.info@gmail.com) is monitored. | — |
 | 93 lesson photos | Make them with `docs/lesson-image-prompts.md`, upload to the Media Library, then ask Claude to attach them |
 | Approve the first cohort list | Send it to Claude when ready |
 
