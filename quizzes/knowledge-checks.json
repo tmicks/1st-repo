@@ -1,0 +1,248 @@
+{
+ "version": "2026-12-16",
+ "course_id": 2149631771,
+ "status": "Ready for Kajabi entry. Not deployed. Kajabi quizzes must be built by hand; the connection has no quiz tools.",
+ "settings": {
+  "questions_per_quiz": 3,
+  "choices_per_question": 4,
+  "correct_per_question": 1,
+  "passing_score_percent": 100,
+  "passing_rule": "3 of 3 correct",
+  "retakes": "allowed, unlimited",
+  "feedback": "after submission: show the correct answer and the explanation",
+  "answers_before_submission": "hidden"
+ },
+ "quizzes": [
+  {
+   "id": "kc-think-1", "step": "THINK", "title": "Knowledge Check: Understanding Money", "lesson_id": 2201899253,
+   "module": "STEP 1 — THINK › Module 1: Understanding Money",
+   "dropped": [{"source_index": 3, "reason": "The answer is a list of examples, so it doesn't fit a single correct choice."}],
+   "questions": [
+    {"source_index": 1, "stem": "What is the difference between gross and net income?", "stem_status": "verbatim",
+     "choices": ["Gross is what you actually receive; net is before taxes and deductions.", "Gross is before taxes and deductions; net is what you actually receive.", "Gross and net income are always the same amount.", "Net income includes bonuses; gross income does not."],
+     "correct": 1, "correct_source": "verbatim",
+     "explanation": "Gross income is your pay before taxes and deductions. Net income is what you actually receive, so build your budget on net income."},
+    {"source_index": 2, "stem": "Which choice gives one example of a fixed expense and one of a variable expense?", "stem_status": "adapted", "original_stem": "Give one example of a fixed expense and one of a variable expense.",
+     "choices": ["Fixed: groceries or gas. Variable: rent or a car payment.", "Fixed: a movie ticket. Variable: a car payment.", "Fixed: rent or a car payment. Variable: groceries or gas.", "Fixed: holiday gifts. Variable: rent."],
+     "correct": 2, "correct_source": "verbatim",
+     "explanation": "Fixed expenses, like rent or a car payment, stay about the same each month. Variable expenses, like groceries or gas, change with how much you use."},
+    {"source_index": 4, "stem": "What are the four steps of the decision process?", "stem_status": "verbatim",
+     "choices": ["Plan, Budget, Spend, Save", "Pause, Ask, Compare, Decide.", "Research, Borrow, Buy, Review", "Ask, Shop, Purchase, Return"],
+     "correct": 1, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "The decision process from this module is Pause, Ask, Compare, Decide. Review Module 1 if you missed it."}
+   ]
+  },
+  {
+   "id": "kc-think-2", "step": "THINK", "title": "Knowledge Check: Banking", "lesson_id": 2201899258,
+   "module": "STEP 1 — THINK › Module 2: Banking",
+   "dropped": [{"source_index": 3, "reason": "Two-part answer (two fees, plus a way to avoid each) doesn't fit a single correct choice."}],
+   "questions": [
+    {"source_index": 1, "stem": "What is the main purpose of a checking account vs. a savings account?", "stem_status": "verbatim",
+     "choices": ["Checking: money set aside for goals and emergencies. Savings: everyday spending and bills.", "Both accounts are mainly for long-term investing.", "Checking is only for business use; savings is only for personal use.", "Checking: everyday spending and bills. Savings: money set aside for goals and emergencies."],
+     "correct": 3, "correct_source": "verbatim",
+     "explanation": "Use checking for everyday spending and bills, and savings for money you set aside for goals and emergencies."},
+    {"source_index": 2, "stem": "How can direct deposit help you save automatically?", "stem_status": "verbatim",
+     "choices": ["You can split your deposit so part goes straight to savings.", "It raises your hourly pay.", "It removes all bank fees automatically.", "It pays all your bills without any setup."],
+     "correct": 0, "correct_source": "verbatim",
+     "explanation": "Most employers let you split direct deposit, so part of each paycheck goes straight to savings before you can spend it."},
+    {"source_index": 4, "stem": "What helps build a positive banking history?", "stem_status": "verbatim",
+     "choices": ["Opening and closing accounts often", "Letting your balance go negative and paying it back later", "Consistent deposits, avoiding overdrafts, keeping accounts in good standing.", "Using only cash and never depositing"],
+     "correct": 2, "correct_source": "verbatim",
+     "explanation": "Banks look for consistent deposits, no overdrafts and accounts kept in good standing."}
+   ]
+  },
+  {
+   "id": "kc-think-3", "step": "THINK", "title": "Knowledge Check: Budgeting and Cash Flow", "lesson_id": 2201899263,
+   "module": "STEP 1 — THINK › Module 3: Budgeting and Cash Flow",
+   "dropped": [{"source_index": 2, "reason": "The other three test the module's key ideas more directly, and this answer is easier to guess."}],
+   "questions": [
+    {"source_index": 1, "stem": "What does the 50/30/20 framework stand for?", "stem_status": "verbatim",
+     "choices": ["50% savings, 30% needs, 20% wants", "50% wants, 30% needs, 20% savings and extra debt payments", "50% needs, 30% wants, 20% savings and extra debt payments.", "50% needs, 30% savings, 20% wants"],
+     "correct": 2, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "50/30/20 means 50% for needs, 30% for wants, and 20% for savings and extra debt payments."},
+    {"source_index": 3, "stem": "How can a budget balance on paper but still run short?", "stem_status": "verbatim",
+     "choices": ["Bills can come due before payday (a timing or cash-flow problem).", "Budgets only work for people with high incomes.", "Writing a budget lowers your income.", "Banks hold back part of every paycheck."],
+     "correct": 0, "correct_source": "verbatim",
+     "explanation": "A budget can add up for the month and still come up short if bills are due before your paycheck arrives. That is a cash-flow timing problem."},
+    {"source_index": 4, "stem": "What usually comes before extra debt payments in the priority order?", "stem_status": "verbatim",
+     "choices": ["Vacations and entertainment", "Essentials, minimum payments and a starter emergency fund.", "Investing in the stock market", "New purchases on credit"],
+     "correct": 1, "correct_source": "verbatim",
+     "explanation": "Cover essentials, minimum payments and a starter emergency fund before putting extra money toward debt."}
+   ]
+  },
+  {
+   "id": "kc-think-4", "step": "THINK", "title": "Knowledge Check: Savings and Goals", "lesson_id": 2201899268,
+   "module": "STEP 1 — THINK › Module 4: Savings and Financial Goals",
+   "dropped": [{"source_index": 4, "reason": "Open-ended reasoning question; the three approved MC questions are kept."}],
+   "questions": [
+    {"source_index": 1, "stem": "What is a common guideline for a long-term emergency fund?", "stem_status": "verbatim",
+     "choices": ["Three to six months of essential expenses (after a starter fund).", "One week of income", "One month of essential expenses", "Two years of total income"],
+     "correct": 0, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "After a starter fund, a common long-term goal is three to six months of essential expenses."},
+    {"source_index": 2, "stem": "What does \"pay yourself first\" mean?", "stem_status": "verbatim",
+     "choices": ["Save whatever is left at the end of the month", "Move money to savings right after payday, before other spending.", "Buy yourself something as a reward each payday", "Pay off every debt before saving anything"],
+     "correct": 1, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "Paying yourself first means moving money to savings right after payday, before other spending."},
+    {"source_index": 3, "stem": "What does SMART stand for?", "stem_status": "verbatim",
+     "choices": ["Simple, Manageable, Affordable, Realistic, Trackable", "Savings, Money, Assets, Retirement, Taxes", "Specific, Motivating, Ambitious, Rewarding, Timely", "Specific, Measurable, Achievable, Relevant, Time-bound."],
+     "correct": 3, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "SMART goals are Specific, Measurable, Achievable, Relevant and Time-bound."}
+   ]
+  },
+  {
+   "id": "kc-establish-1", "step": "ESTABLISH", "title": "Knowledge Check: Understanding Credit", "lesson_id": 2201899287,
+   "module": "STEP 2 — ESTABLISH › Module 1: Understanding Credit",
+   "dropped": [
+    {"source_index": 2, "reason": "Payment history is also taught in its own lesson; the three kept questions cover more of the module."},
+    {"source_index": 4, "reason": "Approved MC, but the 3-question limit means one more had to go; the kept questions are more practical (safe free source, a calculation, debt-to-income)."}
+   ],
+   "questions": [
+    {"source_index": 1, "stem": "Where can you get free credit reports from all three bureaus?", "stem_status": "verbatim",
+     "choices": ["Any website that advertises a free credit score", "AnnualCreditReport.com.", "Only by paying each bureau a fee", "Only through your bank's mobile app"],
+     "correct": 1, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "AnnualCreditReport.com is the official free source for reports from all three bureaus. Be careful with other sites that advertise free scores."},
+    {"source_index": 3, "stem": "Calculate utilization: $450 balance on a $1,500 limit.", "stem_status": "verbatim",
+     "choices": ["3%", "15%", "45%", "30%."],
+     "correct": 3, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "Utilization = balance ÷ limit. $450 ÷ $1,500 = 0.30, or 30%."},
+    {"source_index": 5, "stem": "How is debt-to-income ratio calculated?", "stem_status": "verbatim",
+     "choices": ["Total debt balance ÷ annual income", "Monthly debt payments ÷ gross monthly income.", "Gross monthly income ÷ monthly debt payments", "Monthly debt payments ÷ monthly savings"],
+     "correct": 1, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "Debt-to-income ratio = monthly debt payments ÷ gross monthly income. Lenders use it when you apply for credit or a home."}
+   ]
+  },
+  {
+   "id": "kc-establish-2", "step": "ESTABLISH", "title": "Knowledge Check: Credit Improvement", "lesson_id": 2201899293,
+   "module": "STEP 2 — ESTABLISH › Module 2: Credit Improvement Education",
+   "dropped": [{"source_index": 1, "reason": "The answer is a list of examples, so it doesn't fit a single correct choice."}],
+   "questions": [
+    {"source_index": 2, "stem": "Who can you dispute inaccurate information with?", "stem_status": "verbatim",
+     "choices": ["Only your employer", "Only a debt collector's website", "The credit bureau reporting it and the company that furnished the information.", "No one; credit reports cannot be corrected"],
+     "correct": 2, "correct_source": "verbatim",
+     "explanation": "You can dispute with the credit bureau that reports the information and with the company that furnished it."},
+    {"source_index": 3, "stem": "Can accurate negative information be removed just because it is negative?", "stem_status": "verbatim",
+     "choices": ["Yes, if you dispute it with all three bureaus", "Yes, if you hire a credit repair company", "Generally, no.", "Yes, automatically after 30 days"],
+     "correct": 2, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "Generally, no. Disputes are for information that is inaccurate or incomplete, not for accurate information you'd rather not see."},
+    {"source_index": 4, "stem": "Which choice lists responsible credit-building habits?", "stem_status": "adapted", "original_stem": "Name two responsible credit-building habits.",
+     "choices": ["On-time payments, low utilization, limited new applications, keeping good accounts open.", "Maxing out cards, then paying only the minimum", "Applying for many new cards at once", "Closing your oldest account in good standing"],
+     "correct": 0, "correct_source": "verbatim",
+     "explanation": "Responsible habits: pay on time, keep utilization low, limit new applications and keep good accounts open."}
+   ]
+  },
+  {
+   "id": "kc-establish-3", "step": "ESTABLISH", "title": "Knowledge Check: Housing Positioning", "lesson_id": 2201899300,
+   "module": "STEP 2 — ESTABLISH › Module 3: Housing Positioning",
+   "dropped": [{"source_index": 2, "reason": "The answer is a list of examples, so it doesn't fit a single correct choice."}],
+   "questions": [
+    {"source_index": 1, "stem": "What common guideline is used for housing affordability?", "stem_status": "verbatim",
+     "choices": ["Keep housing costs at or below about 10% of gross monthly income", "Keep housing costs at or below about 30% of gross monthly income.", "Keep housing costs at about 50% of gross monthly income", "Keep housing costs at or below about 75% of take-home pay"],
+     "correct": 1, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "A common guideline is to keep housing costs at or below about 30% of gross monthly income."},
+    {"source_index": 3, "stem": "What is the difference between pre-qualification and pre-approval?", "stem_status": "verbatim",
+     "choices": ["They are the same thing.", "Pre-approval is an estimate; pre-qualification involves the lender reviewing documents and credit.", "Pre-qualification guarantees a loan; pre-approval does not.", "Pre-qualification is an estimate; pre-approval involves the lender reviewing documents and credit."],
+     "correct": 3, "correct_source": "verbatim",
+     "explanation": "Pre-qualification is an estimate. Pre-approval means the lender has reviewed your documents and credit."},
+    {"source_index": 4, "stem": "Where can you find free or low-cost homebuyer counseling?", "stem_status": "verbatim",
+     "choices": ["HUD-approved housing counseling agencies (hud.gov).", "Only from the seller's real estate agent", "Any website that promises guaranteed approval", "Only from a paid mortgage broker"],
+     "correct": 0, "correct_source": "verbatim",
+     "explanation": "HUD-approved housing counseling agencies (find them at hud.gov) offer free or low-cost homebuyer counseling."}
+   ]
+  },
+  {
+   "id": "kc-establish-4", "step": "ESTABLISH", "title": "Knowledge Check: Financial Stability", "lesson_id": 2201899306,
+   "module": "STEP 2 — ESTABLISH › Module 4: Financial Stability",
+   "dropped": [{"source_index": 4, "reason": "The answer is a list of examples, so it doesn't fit a single correct choice."}],
+   "questions": [
+    {"source_index": 1, "stem": "Which choice lists documents commonly used to verify income?", "stem_status": "adapted", "original_stem": "Name three documents commonly used to verify income.",
+     "choices": ["Library card, gym membership, store receipts", "Pay stubs, W-2s, tax returns, offer letters, benefits award letters.", "Social media profiles, a résumé, a utility bill", "Credit card statements only"],
+     "correct": 1, "correct_source": "verbatim, without the leading \"Examples:\"",
+     "explanation": "Pay stubs, W-2s, tax returns, offer letters and benefits award letters are commonly used to verify income."},
+    {"source_index": 2, "stem": "What form affects how much tax is withheld from your paycheck?", "stem_status": "verbatim",
+     "choices": ["Form W-2", "Form 1099", "Form W-4.", "Form 1040"],
+     "correct": 2, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "Form W-4 tells your employer how much tax to withhold. A W-2 reports what you earned and what was withheld."},
+    {"source_index": 3, "stem": "What is the difference between the avalanche and snowball methods?", "stem_status": "verbatim",
+     "choices": ["Avalanche targets the smallest balance first; snowball targets the highest APR first.", "Both methods pay only the minimum on every debt.", "Avalanche combines all debts into one loan; snowball does not.", "Avalanche targets the highest APR first; snowball targets the smallest balance first."],
+     "correct": 3, "correct_source": "verbatim",
+     "explanation": "Avalanche pays the highest-APR debt first. Snowball pays the smallest balance first."}
+   ]
+  },
+  {
+   "id": "kc-build-1", "step": "BUILD", "title": "Knowledge Check: Entrepreneurial Foundations", "lesson_id": 2201899322,
+   "module": "STEP 3 — BUILD › Module 1: Entrepreneurial Foundations",
+   "dropped": [{"source_index": 3, "reason": "The answer is a list of examples, so it doesn't fit a single correct choice."}],
+   "questions": [
+    {"source_index": 1, "stem": "What three things overlap in a strong business opportunity?", "stem_status": "verbatim",
+     "choices": ["Your skills, a real problem, and people willing to pay.", "A loan, a logo, and a website", "Low prices, long hours, and luck", "A storefront, employees, and inventory"],
+     "correct": 0, "correct_source": "verbatim",
+     "explanation": "A strong opportunity is where your skills, a real problem, and people willing to pay overlap."},
+    {"source_index": 2, "stem": "What is the best way to learn about your customers?", "stem_status": "verbatim",
+     "choices": ["Guess based on your own preferences", "Copy a competitor's marketing", "Talk to them.", "Wait until after launch to find out"],
+     "correct": 2, "correct_source": "verbatim",
+     "explanation": "Talk to them. Conversations with real customers tell you what they need and will pay for."},
+    {"source_index": 4, "stem": "What is the difference between revenue and profit?", "stem_status": "verbatim",
+     "choices": ["Revenue is what remains after costs; profit is money from sales.", "Revenue is money from sales; profit is what remains after costs.", "They are always the same number.", "Profit is money borrowed to start a business."],
+     "correct": 1, "correct_source": "verbatim",
+     "explanation": "Revenue is money from sales. Profit is what remains after costs."}
+   ]
+  },
+  {
+   "id": "kc-build-2", "step": "BUILD", "title": "Knowledge Check: Starting a Business", "lesson_id": 2201899327,
+   "module": "STEP 3 — BUILD › Module 2: Starting a Business",
+   "dropped": [{"source_index": 4, "reason": "The answer is a list of examples, so it doesn't fit a single correct choice."}],
+   "questions": [
+    {"source_index": 1, "stem": "What is one key difference between a sole proprietorship and an LLC?", "stem_status": "verbatim",
+     "choices": ["A sole proprietorship never pays taxes; an LLC always does.", "An LLC can only have one owner; a sole proprietorship can have many.", "An LLC can help separate business and personal liability; a sole proprietorship does not.", "A sole proprietorship must register with the SEC; an LLC does not."],
+     "correct": 2, "correct_source": "verbatim",
+     "explanation": "An LLC can help separate business and personal liability. A sole proprietorship does not."},
+    {"source_index": 2, "stem": "Where can you get an EIN for free?", "stem_status": "verbatim",
+     "choices": ["IRS.gov.", "Your state's DMV", "Only through a paid filing service", "Your bank"],
+     "correct": 0, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "An EIN is free from IRS.gov. You don't need to pay a filing service for one."},
+    {"source_index": 3, "stem": "Why should business and personal money be kept separate?", "stem_status": "verbatim",
+     "choices": ["It is required to get a credit card.", "It lets you avoid paying taxes.", "It raises your personal credit score automatically.", "It simplifies bookkeeping and taxes and documents the business's financial history."],
+     "correct": 3, "correct_source": "verbatim",
+     "explanation": "Separate accounts simplify bookkeeping and taxes and build a record of the business's financial history."}
+   ]
+  },
+  {
+   "id": "kc-build-3", "step": "BUILD", "title": "Knowledge Check: Business Financial Management", "lesson_id": 2201899333,
+   "module": "STEP 3 — BUILD › Module 3: Business Credit and Financial Management",
+   "dropped": [{"source_index": 1, "reason": "The answer is a list of examples, so it doesn't fit a single correct choice."}],
+   "questions": [
+    {"source_index": 2, "stem": "How often should you reconcile your books with bank statements?", "stem_status": "verbatim",
+     "choices": ["Once a year at tax time", "Only when the balance looks wrong", "At least monthly.", "Every five years"],
+     "correct": 2, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "Reconcile at least monthly so you catch errors and missing transactions early."},
+    {"source_index": 3, "stem": "How can a profitable business run out of cash?", "stem_status": "verbatim",
+     "choices": ["Clients pay late or expenses come due before income arrives.", "It can't; profitable businesses always have cash.", "Only if money is stolen", "By charging too much for its services"],
+     "correct": 0, "correct_source": "verbatim",
+     "explanation": "Profit is not the same as cash. Late-paying clients or bills due before income arrives can leave a profitable business short."},
+    {"source_index": 4, "stem": "What four things should a price cover?", "stem_status": "verbatim",
+     "choices": ["Rent, a logo, a website and ads", "Direct costs, overhead, your pay and profit.", "Materials, discounts, refunds and taxes", "Only the cost of materials"],
+     "correct": 1, "correct_source": "verbatim",
+     "explanation": "A price should cover direct costs, overhead, your pay and profit."}
+   ]
+  },
+  {
+   "id": "kc-build-4", "step": "BUILD", "title": "Knowledge Check: Business Growth", "lesson_id": 2201899339,
+   "module": "STEP 3 — BUILD › Module 4: Business Growth",
+   "dropped": [{"source_index": 2, "reason": "The other three test specific frameworks and resources from the module; this answer is easier to guess."}],
+   "questions": [
+    {"source_index": 1, "stem": "Complete the message formula: \"I help ___ ___ so they can ___.\"", "stem_status": "verbatim",
+     "choices": ["Product, price, discount", "Owner, competitor, profit", "Customer, problem solved, result.", "Brand, logo, slogan"],
+     "correct": 2, "correct_source": "verbatim",
+     "explanation": "The formula is: I help [customer] [problem solved] so they can [result]."},
+    {"source_index": 3, "stem": "What are the five steps of the sales conversation?", "stem_status": "verbatim",
+     "choices": ["Pitch, Discount, Close, Invoice, Repeat", "Introduce, Present, Negotiate, Close, Leave", "Listen, Pitch, Pressure, Close, Follow up", "Listen, Connect, Address concerns, Ask, Follow up."],
+     "correct": 3, "correct_source": "approved MC (2026-12-09)",
+     "explanation": "The five steps are Listen, Connect, Address concerns, Ask, Follow up."},
+    {"source_index": 4, "stem": "Which choice lists free sources of small-business advising?", "stem_status": "adapted", "original_stem": "Name three free sources of small-business advising.",
+     "choices": ["SBA resources, SBDCs, SCORE.", "Paid business coaches, private consultants, franchise sellers", "Social media influencers only", "Online ads that promise guaranteed funding"],
+     "correct": 0, "correct_source": "verbatim",
+     "explanation": "SBA resources, Small Business Development Centers (SBDCs) and SCORE offer free small-business advising."}
+   ]
+  }
+ ]
+}

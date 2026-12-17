@@ -1,0 +1,263 @@
+{
+ "read_from_kajabi": "2026-12-16",
+ "course_id": 2149631771,
+ "note": "Questions and on-page answers as they appear in the live Knowledge Check lessons. Read-only reference; the lessons were not changed.",
+ "lessons": {
+  "2201899253": {
+   "title": "Knowledge Check: Understanding Money",
+   "questions": [
+    {
+     "q": "What is the difference between gross and net income?",
+     "a": "Gross is before taxes and deductions; net is what you actually receive."
+    },
+    {
+     "q": "Give one example of a fixed expense and one of a variable expense.",
+     "a": "Fixed: rent or a car payment. Variable: groceries or gas."
+    },
+    {
+     "q": "Name one irregular expense that many budgets forget.",
+     "a": "Examples: car repairs, annual subscriptions, school supplies, holidays."
+    },
+    {
+     "q": "What are the four steps of the decision process?",
+     "a": "Pause, Ask, Compare, Decide."
+    }
+   ]
+  },
+  "2201899258": {
+   "title": "Knowledge Check: Banking",
+   "questions": [
+    {
+     "q": "What is the main purpose of a checking account vs. a savings account?",
+     "a": "Checking: everyday spending and bills. Savings: money set aside for goals and emergencies."
+    },
+    {
+     "q": "How can direct deposit help you save automatically?",
+     "a": "You can split your deposit so part goes straight to savings."
+    },
+    {
+     "q": "Name two banking fees and one way to avoid each.",
+     "a": "Examples: overdraft (low-balance alerts, opting out of overdraft coverage); monthly fee (meet the waiver requirements)."
+    },
+    {
+     "q": "What helps build a positive banking history?",
+     "a": "Consistent deposits, avoiding overdrafts, keeping accounts in good standing."
+    }
+   ]
+  },
+  "2201899263": {
+   "title": "Knowledge Check: Budgeting and Cash Flow",
+   "questions": [
+    {
+     "q": "What does the 50/30/20 framework stand for?",
+     "a": "50% needs, 30% wants, 20% savings and extra debt payments."
+    },
+    {
+     "q": "Why is tracking expenses necessary if you already have a budget?",
+     "a": "Tracking shows what actually happened so you can adjust."
+    },
+    {
+     "q": "How can a budget balance on paper but still run short?",
+     "a": "Bills can come due before payday (a timing or cash-flow problem)."
+    },
+    {
+     "q": "What usually comes before extra debt payments in the priority order?",
+     "a": "Essentials, minimum payments and a starter emergency fund."
+    }
+   ]
+  },
+  "2201899268": {
+   "title": "Knowledge Check: Savings and Goals",
+   "questions": [
+    {
+     "q": "What is a common guideline for a long-term emergency fund?",
+     "a": "Three to six months of essential expenses (after a starter fund)."
+    },
+    {
+     "q": "What does \"pay yourself first\" mean?",
+     "a": "Move money to savings right after payday, before other spending."
+    },
+    {
+     "q": "What does SMART stand for?",
+     "a": "Specific, Measurable, Achievable, Relevant, Time-bound."
+    },
+    {
+     "q": "Why use a 90-day action plan?",
+     "a": "It is long enough to make progress and short enough to stay focused."
+    }
+   ]
+  },
+  "2201899287": {
+   "title": "Knowledge Check: Understanding Credit",
+   "questions": [
+    {
+     "q": "Where can you get free credit reports from all three bureaus?",
+     "a": "AnnualCreditReport.com."
+    },
+    {
+     "q": "Which score factor is generally the most important?",
+     "a": "Payment history."
+    },
+    {
+     "q": "Calculate utilization: $450 balance on a $1,500 limit.",
+     "a": "30%."
+    },
+    {
+     "q": "What is the difference between a hard and soft inquiry?",
+     "a": "Hard inquiries come from credit applications and can affect scores; soft inquiries do not."
+    },
+    {
+     "q": "How is debt-to-income ratio calculated?",
+     "a": "Monthly debt payments ÷ gross monthly income."
+    }
+   ]
+  },
+  "2201899293": {
+   "title": "Knowledge Check: Credit Improvement",
+   "questions": [
+    {
+     "q": "Name two examples of potentially inaccurate credit information.",
+     "a": "Examples: accounts you don't recognize, on-time payments reported late, duplicate debts, wrong balances."
+    },
+    {
+     "q": "Who can you dispute inaccurate information with?",
+     "a": "The credit bureau reporting it and the company that furnished the information."
+    },
+    {
+     "q": "Can accurate negative information be removed just because it is negative?",
+     "a": "Generally, no."
+    },
+    {
+     "q": "Name two responsible credit-building habits.",
+     "a": "On-time payments, low utilization, limited new applications, keeping good accounts open."
+    }
+   ]
+  },
+  "2201899300": {
+   "title": "Knowledge Check: Housing Positioning",
+   "questions": [
+    {
+     "q": "What common guideline is used for housing affordability?",
+     "a": "Keep housing costs at or below about 30% of gross monthly income."
+    },
+    {
+     "q": "Name three costs besides rent or mortgage that belong in a housing budget.",
+     "a": "Examples: utilities, insurance, property taxes, HOA fees, maintenance."
+    },
+    {
+     "q": "What is the difference between pre-qualification and pre-approval?",
+     "a": "Pre-qualification is an estimate; pre-approval involves the lender reviewing documents and credit."
+    },
+    {
+     "q": "Where can you find free or low-cost homebuyer counseling?",
+     "a": "HUD-approved housing counseling agencies (hud.gov)."
+    }
+   ]
+  },
+  "2201899306": {
+   "title": "Knowledge Check: Financial Stability",
+   "questions": [
+    {
+     "q": "Name three documents commonly used to verify income.",
+     "a": "Examples: pay stubs, W-2s, tax returns, offer letters, benefits award letters."
+    },
+    {
+     "q": "What form affects how much tax is withheld from your paycheck?",
+     "a": "Form W-4."
+    },
+    {
+     "q": "What is the difference between the avalanche and snowball methods?",
+     "a": "Avalanche targets the highest APR first; snowball targets the smallest balance first."
+    },
+    {
+     "q": "Name three pillars of financial stability.",
+     "a": "Examples: steady income, emergency fund, manageable debt, insurance, stable housing, regular review."
+    }
+   ]
+  },
+  "2201899322": {
+   "title": "Knowledge Check: Entrepreneurial Foundations",
+   "questions": [
+    {
+     "q": "What three things overlap in a strong business opportunity?",
+     "a": "Your skills, a real problem, and people willing to pay."
+    },
+    {
+     "q": "What is the best way to learn about your customers?",
+     "a": "Talk to them."
+    },
+    {
+     "q": "Name three common business models.",
+     "a": "Examples: service, product, contracting, subscription, hybrid."
+    },
+    {
+     "q": "What is the difference between revenue and profit?",
+     "a": "Revenue is money from sales; profit is what remains after costs."
+    }
+   ]
+  },
+  "2201899327": {
+   "title": "Knowledge Check: Starting a Business",
+   "questions": [
+    {
+     "q": "What is one key difference between a sole proprietorship and an LLC?",
+     "a": "An LLC can help separate business and personal liability; a sole proprietorship does not."
+    },
+    {
+     "q": "Where can you get an EIN for free?",
+     "a": "IRS.gov."
+    },
+    {
+     "q": "Why should business and personal money be kept separate?",
+     "a": "It simplifies bookkeeping and taxes and documents the business's financial history."
+    },
+    {
+     "q": "Name two types of business insurance.",
+     "a": "Examples: general liability, professional liability, commercial auto, workers' compensation."
+    }
+   ]
+  },
+  "2201899333": {
+   "title": "Knowledge Check: Business Financial Management",
+   "questions": [
+    {
+     "q": "Name two business credit bureaus.",
+     "a": "Examples: Dun & Bradstreet, Experian Business, Equifax Business."
+    },
+    {
+     "q": "How often should you reconcile your books with bank statements?",
+     "a": "At least monthly."
+    },
+    {
+     "q": "How can a profitable business run out of cash?",
+     "a": "Clients pay late or expenses come due before income arrives."
+    },
+    {
+     "q": "What four things should a price cover?",
+     "a": "Direct costs, overhead, your pay and profit."
+    }
+   ]
+  },
+  "2201899339": {
+   "title": "Knowledge Check: Business Growth",
+   "questions": [
+    {
+     "q": "Complete the message formula: \"I help ___ ___ so they can ___.\"",
+     "a": "Customer, problem solved, result."
+    },
+    {
+     "q": "Why is customer feedback valuable?",
+     "a": "It improves your offer and leads to repeat business and referrals."
+    },
+    {
+     "q": "What are the five steps of the sales conversation?",
+     "a": "Listen, Connect, Address concerns, Ask, Follow up."
+    },
+    {
+     "q": "Name three free sources of small-business advising.",
+     "a": "SBA resources, SBDCs, SCORE."
+    }
+   ]
+  }
+ }
+}
