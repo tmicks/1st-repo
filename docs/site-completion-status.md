@@ -34,7 +34,7 @@ Updated 2026-12-16. Covers everything except the 93 lesson photos (see `docs/les
 
 | Item | Where in Kajabi |
 |---|---|
-| Site name shows as **"Legacywork"** (browser tab and Kajabi emails). Change it to **Legacy Work**. | Settings → Site Details → Site Title |
+| ✅ Done 2026-12-17: the site title was changed from "Legacywork" to **"LegacyWork"**, read back from Kajabi. The owner chose to keep it without a space. | Settings → Site Details → Site Title |
 | Instructor name and bio are blank (optional) | Settings → Site Details |
 | Paste the general access email (text in `docs/demo-student-test-action-sheet.md`) | Settings → Emails → Member Access / Welcome email |
 | Build the 12 knowledge-check quizzes (80%, unlimited retakes) | Course → each Knowledge Check lesson → Add Assessment (questions in `docs/knowledge-check-quiz-setup.md`) |
