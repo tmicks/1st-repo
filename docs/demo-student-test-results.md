@@ -44,7 +44,7 @@ The owner took **Quiz: Understanding Money** while signed in as Demo Student (co
 | Check | Expected | Result | Status |
 |---|---|---|---|
 | Attempt 1: answers B, C, A (2 of 3 right) | 67%, not passed | **0%** | ⚠️ Needs a recheck (see below) |
-| Feedback after submitting | Correct answer and explanation shown | No explanations, because none were entered in the quiz | ⚠️ Open: explanations not entered |
+| Feedback after submitting | Correct answer and explanation shown | No explanations, because none were entered in the quiz | Owner decided on 2026-12-17 to skip explanations. Students see their score only. Explanations stay in the setup sheet in case they're wanted later |
 | Retake allowed | Yes | Yes | ✅ |
 | Attempt 2: answers B, C, B | 100%, passed | 100% | ✅ |
 | Quiz: Banking has 3 questions | 3 | 3 | ✅ |
