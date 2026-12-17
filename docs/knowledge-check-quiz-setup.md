@@ -13,7 +13,7 @@
 | Allow retakes | Retake option, if shown | Allow, with no limit |
 | Show feedback after submission | **Hide answers on results page** | **Off**, so students see the correct answer after submitting |
 | Explanations | Per-question explanation or feedback field, if your Kajabi has one | Paste the *Explanation* text below |
-| Answers hidden before submission | Kajabi shows no answers before submit | No action needed in the quiz itself (but see the on-page answers issue in the report) |
+| Answers hidden before submission | Kajabi shows no answers before submit | No action needed. The on-page Answers lists were removed from all 12 lessons on 2026-12-17 (originals in `quizzes/lesson-body-backup-2026-12-17.json`) |
 | Question type | Multiple choice, one answer | Mark exactly one choice as correct |
 | Don't block lesson completion | **Prevent member from marking quiz as complete without a passing grade** | Off, unless you approve it separately |
 
