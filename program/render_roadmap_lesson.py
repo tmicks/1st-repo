@@ -72,7 +72,7 @@ def render(data):
                  or acts[i]["delivery_type"] in ("scheduled_virtual_session", "in_person_finance_team")]
         coming = [acts[i]["title"] for i in w["activity_ids"]
                   if acts[i]["content_status"] != "existing" and acts[i]["delivery_type"] == "digital_lesson"]
-        head = "Orientation" if w["week"] == 0 else f"Week {w['week']}"
+        head = "Before Week 1" if w["week"] == 0 else f"Week {w['week']}"
         out.append(f"<p><strong>{head} — {e(w['title'])}</strong><br>{e(w['focus'])}</p>")
         lines = [item(a) for a in shown]
         if not any(a["content_status"] == "existing" for a in shown) and coming:

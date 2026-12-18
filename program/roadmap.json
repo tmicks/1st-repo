@@ -62,7 +62,7 @@
   {
    "week": 0,
    "step": "start",
-   "title": "Before Week 1: Program Orientation",
+   "title": "Program Orientation",
    "focus": "Get set up and establish your starting point.",
    "activity_ids": [
     "lesson-2201899235",
@@ -2116,7 +2116,7 @@
   },
   {
    "id": "lesson-2201899357",
-   "title": "Your EEC → EEP Business Development Roadmap",
+   "title": "Your EEP → EEC Business Development Roadmap",
    "step": "eep_eec",
    "week": 22,
    "delivery_type": "digital_lesson",
@@ -2125,8 +2125,7 @@
    "kajabi_lesson_id": 2201899357,
    "lesson_number": 89,
    "verification_required": false,
-   "content_status": "existing",
-   "note": "Kajabi title says 'EEC → EEP'. Must become 'EEP → EEC' (rename awaiting authorization)."
+   "content_status": "existing"
   },
   {
    "id": "lesson-2201899358",

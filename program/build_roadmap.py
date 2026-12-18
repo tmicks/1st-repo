@@ -81,7 +81,7 @@ L = {
     83: (2201899351, "EEP and EEC Program Orientation"), 84: (2201899352, "Contractor Development"),
     85: (2201899353, "Business Documentation"), 86: (2201899354, "Capacity Development"),
     87: (2201899355, "Business Opportunity Identification"), 88: (2201899356, "Business Capital Pathways"),
-    89: (2201899357, "Your EEC → EEP Business Development Roadmap"),
+    89: (2201899357, "Your EEP → EEC Business Development Roadmap"),
     90: (2201899358, "Assemble Your Legacy Blueprint"), 91: (2201899359, "Progress Review"),
     92: (2201899360, "OWN: Your Long-Term Path"), 93: (2201899361, "Continued Support and Follow-Up"),
 }
@@ -106,7 +106,7 @@ STEPS = [
 # week, step, title, focus, existing lesson numbers, extra (new) activities
 # extra activity: (title, delivery_type, required, verification_required, description)
 WEEKS = [
-    (0, "start", "Before Week 1: Program Orientation", "Get set up and establish your starting point.",
+    (0, "start", "Program Orientation", "Get set up and establish your starting point.",
      [1, 2, 3, 4, 5, 6], []),
     (1, "think", "Understanding Money", "Where your money comes from and where it goes.",
      [7, 8, 9, 10, 11], [
@@ -283,8 +283,6 @@ def lesson_activity(n, week, step):
     }
     if n in QUIZ:
         a["kajabi_quiz_item_id"] = QUIZ[n]
-    if n == 89:
-        a["note"] = "Kajabi title says 'EEC → EEP'. Must become 'EEP → EEC' (rename awaiting authorization)."
     return a
 
 
