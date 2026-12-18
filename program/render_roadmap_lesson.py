@@ -84,7 +84,8 @@ def render(data):
             lines.append("<li><strong>Supplemental topics (not yet in the course):</strong> " + e("; ".join(coming))
                          + ". These may be provided separately, for example at a Finance Team workshop or a "
                          "Legacy Work Connect session. The Legacy Work team will tell you if and when they "
-                         "are available.</li>")
+                         "are available. These supplemental topics are not required to complete your Legacy "
+                         "Blueprint. Continue to the next week's assigned lessons at your own pace.</li>")
         out.append("<ul>\n" + "\n".join(lines) + "\n</ul>")
     out += [
         "<p><strong>OWN</strong> is not a separate step. It is the long-term destination: owning your financial "

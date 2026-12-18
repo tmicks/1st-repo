@@ -51,3 +51,16 @@ Each knowledge check is the last lesson of its course module and is directly fol
 ## Rendering
 
 The preview has no sideways scrolling at phone (390 px) or desktop (1100 px) width: 11 section headings and 110 list items. Kajabi's course theme can only be checked with the lesson's **Preview** button in the Kajabi admin.
+
+---
+
+# Revision 2 — Final wording addition (2026-12-18)
+
+Requested: add the following sentence to Weeks 5 and 17 only. "These supplemental topics are not required to complete your Legacy Blueprint. Continue to the next week's assigned lessons at your own pace."
+
+- Backup of the draft before this edit: `program/kajabi/backups/roadmap-lesson-draft-before-rev2-2026-12-18.html`. It matched the live draft exactly.
+- The sentence was added to the end of the "Supplemental topics" item in Week 5 and in Week 17. It appears exactly twice.
+- **Comparison with the backup:** exactly 2 lines differ, and removing the added sentence makes the draft identical to the backup. Nothing else in the lesson changed.
+- **Whole course read back:** 106 items. The draft is the only item that differs from the previous read-back. All modules, other lessons, quizzes, positions and publishing states are unchanged.
+- The draft is still **unpublished**, with the same title and position.
+- The preview has no sideways scrolling at phone and desktop widths.
