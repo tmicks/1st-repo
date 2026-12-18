@@ -14,7 +14,8 @@ class RoadmapTests(unittest.TestCase):
         self.assertEqual(on_disk, DATA, "roadmap.json is stale; run build_roadmap.py")
 
     def test_every_existing_lesson_used_exactly_once(self):
-        used = [a["lesson_number"] for a in DATA["activities"] if a["content_status"] == "existing"]
+        used = [a["lesson_number"] for a in DATA["activities"]
+                if a["content_status"] == "existing" and a["lesson_number"] is not None]
         self.assertEqual(sorted(used), list(range(1, 94)))
 
     def test_week_numbers_and_steps(self):
@@ -52,6 +53,23 @@ class RoadmapTests(unittest.TestCase):
         weeks = {w["week"]: w for w in DATA["weeks"]}
         self.assertTrue(weeks[21]["title"].startswith("EEP"))
         self.assertTrue(weeks[22]["title"].startswith("EEC"))
+
+    def test_roadmap_lesson_follows_how_blueprint_works(self):
+        ids = DATA["weeks"][0]["activity_ids"]
+        self.assertEqual(ids.index("lesson-2202889294"), ids.index("lesson-2201899236") + 1)
+
+    def test_knowledge_check_comes_after_its_module_lessons(self):
+        # Course modules (lesson numbers) each ending in a knowledge check.
+        modules = [range(7, 12), range(12, 17), range(17, 22), range(22, 27), range(29, 36),
+                   range(36, 42), range(42, 49), range(49, 55), range(57, 62), range(62, 67),
+                   range(67, 73), range(73, 79)]
+        week_of = {a["lesson_number"]: a["week"] for a in DATA["activities"] if a.get("lesson_number")}
+        for mod in modules:
+            kc = mod[-1]
+            self.assertTrue(br.L[kc][1].startswith("Knowledge Check"))
+            for n in mod:
+                self.assertLessEqual(week_of[n], week_of[kc], (n, kc))
+        self.assertEqual(week_of[26], 4)  # Knowledge Check: Savings and Goals
 
     def test_own_is_not_a_required_step(self):
         self.assertNotIn("own", {s["id"] for s in DATA["steps"]})

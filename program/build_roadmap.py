@@ -107,7 +107,7 @@ STEPS = [
 # extra activity: (title, delivery_type, required, verification_required, description)
 WEEKS = [
     (0, "start", "Program Orientation", "Get set up and establish your starting point.",
-     [1, 2, 3, 4, 5, 6], []),
+     [1, 2, 3, "roadmap", 4, 5, 6], []),
     (1, "think", "Understanding Money", "Where your money comes from and where it goes.",
      [7, 8, 9, 10, 11], [
         ("Spending reflection", "reflection_goal_setting", True, False,
@@ -267,7 +267,45 @@ WEEKS = [
 ]
 
 
+# The roadmap lesson itself (added 2026-12-18 as a draft, after "How The Legacy Blueprint Works").
+ROADMAP_LESSON = (2202889294, "Your 24-Week Roadmap")
+
+# Extra lines shown under a week in the student roadmap. Each one restates what an
+# existing lesson already asks students to do; none of them is new curriculum.
+WEEK_NOTES = {
+    15: [
+        ("In this lesson", "Complete the Business Plan (Lean Format) template, using the work you saved "
+                           "from earlier BUILD lessons."),
+        ("Tip", "The template includes a marketing and sales plan, which Week 19 covers. Start your draft "
+                "now and finish that section after Week 19."),
+        ("Deliverable", "Business Plan, saved in your portfolio. Bring it to your BUILD step review with "
+                        "Legacy Work staff."),
+    ],
+    18: [
+        ("In this lesson", "Identify two funding sources that may fit your business and list what each "
+                           "typically asks for, such as a business plan, financial statements or a credit "
+                           "review. Then contact a free advising resource (SBDC or SCORE) to schedule a "
+                           "consultation."),
+        ("Deliverable", "Funding Pathways Worksheet, saved in your portfolio."),
+        ("Builds on", "Business Credit Education and your Business Credit Action Plan from Week 16."),
+    ],
+}
+
+
+def roadmap_lesson_activity(week, step):
+    lid, title = ROADMAP_LESSON
+    return {
+        "id": f"lesson-{lid}", "title": title, "step": step, "week": week,
+        "delivery_type": "reading_resource", "required": True, "pacing": "self_paced",
+        "kajabi_lesson_id": lid, "lesson_number": None,
+        "verification_required": False, "content_status": "existing",
+        "note": "Draft in Kajabi until the owner approves publishing.",
+    }
+
+
 def lesson_activity(n, week, step):
+    if n == "roadmap":
+        return roadmap_lesson_activity(week, step)
     lid, title = L[n]
     if title.startswith("Knowledge Check"):
         dtype = "knowledge_check"
@@ -302,7 +340,10 @@ def build():
                 "content_status": "new_content_needed",
             }
             activities.append(a); ids.append(a["id"])
-        weeks.append({"week": wk, "step": step, "title": title, "focus": focus, "activity_ids": ids})
+        wobj = {"week": wk, "step": step, "title": title, "focus": focus, "activity_ids": ids}
+        if wk in WEEK_NOTES:
+            wobj["roadmap_notes"] = [{"label": a, "text": b} for a, b in WEEK_NOTES[wk]]
+        weeks.append(wobj)
     return {
         "program": "The Legacy Blueprint",
         "note": "Suggested learning sequence, not deadlines. Students stay self-paced except for scheduled sessions.",

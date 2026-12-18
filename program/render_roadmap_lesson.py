@@ -19,6 +19,7 @@ OUT = HERE / "kajabi"
 LABEL = {
     "digital_lesson": "Lesson",
     "knowledge_check": "Knowledge Check + quiz",
+    "reading_resource": "Lesson",
     "reflection_goal_setting": "Reflection &amp; goal setting",
     "scheduled_virtual_session": "Live check-in (Legacy Work Connect)",
     "in_person_finance_team": "In-person workshop (The Finance Team)",
@@ -42,6 +43,8 @@ def item(a):
         return f"<li><strong>{LABEL[a['delivery_type']]}:</strong> {e(a['title'])} — date to be announced</li>"
     label = LABEL.get(a["delivery_type"], "Lesson")
     extra = " <em>(reviewed by staff)</em>" if a["verification_required"] else ""
+    if a.get("kajabi_lesson_id") == 2202889294:
+        extra = " <em>(this lesson)</em>"
     return f"<li><strong>{label}:</strong> {e(a['title'])}{extra}</li>"
 
 
@@ -75,8 +78,13 @@ def render(data):
         head = "Before Week 1" if w["week"] == 0 else f"Week {w['week']}"
         out.append(f"<p><strong>{head} — {e(w['title'])}</strong><br>{e(w['focus'])}</p>")
         lines = [item(a) for a in shown]
+        lines += [f"<li><strong>{e(n['label'])}:</strong> {e(n['text'])}</li>" for n in w.get("roadmap_notes", [])]
         if not any(a["content_status"] == "existing" for a in shown) and coming:
-            lines.append("<li><strong>Coming soon:</strong> " + e("; ".join(coming)) + "</li>")
+            lines.append("<li>No course lessons are assigned this week.</li>")
+            lines.append("<li><strong>Supplemental topics (not yet in the course):</strong> " + e("; ".join(coming))
+                         + ". These may be provided separately, for example at a Finance Team workshop or a "
+                         "Legacy Work Connect session. The Legacy Work team will tell you if and when they "
+                         "are available.</li>")
         out.append("<ul>\n" + "\n".join(lines) + "\n</ul>")
     out += [
         "<p><strong>OWN</strong> is not a separate step. It is the long-term destination: owning your financial "
@@ -87,8 +95,10 @@ def render(data):
         "<p>Mark each lesson complete in the course when you finish it. Real-world tasks and action plans "
         "marked <em>(reviewed by staff)</em> are checked with the Legacy Work team. Do not upload documents here.</p>",
         "<h3>Deliverable</h3>",
-        "<p>✅ <strong>My Roadmap Start Dates</strong> — the week you plan to begin THINK, ESTABLISH and BUILD, "
-        "saved in your portfolio.</p>",
+        "<p>✅ <strong>My Roadmap Start Dates</strong> — write the week you plan to begin THINK, ESTABLISH and "
+        "BUILD on your <strong>Program Schedule</strong>, in the <strong>Start Here</strong> section of your "
+        "Legacy Blueprint Portfolio (your binder or digital folder). Your portfolio stays with you; nothing is "
+        "uploaded to the course.</p>",
     ]
     return "\n\n".join(out) + "\n"
 

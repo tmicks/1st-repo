@@ -68,6 +68,7 @@
     "lesson-2201899235",
     "lesson-2202629746",
     "lesson-2201899236",
+    "lesson-2202889294",
     "lesson-2201899237",
     "lesson-2201899238",
     "lesson-2201899239"
@@ -282,6 +283,20 @@
     "lesson-2201899337",
     "w15-new-1",
     "w15-new-2"
+   ],
+   "roadmap_notes": [
+    {
+     "label": "In this lesson",
+     "text": "Complete the Business Plan (Lean Format) template, using the work you saved from earlier BUILD lessons."
+    },
+    {
+     "label": "Tip",
+     "text": "The template includes a marketing and sales plan, which Week 19 covers. Start your draft now and finish that section after Week 19."
+    },
+    {
+     "label": "Deliverable",
+     "text": "Business Plan, saved in your portfolio. Bring it to your BUILD step review with Legacy Work staff."
+    }
    ]
   },
   {
@@ -322,6 +337,20 @@
     "w18-new-1",
     "w18-new-2",
     "w18-new-3"
+   ],
+   "roadmap_notes": [
+    {
+     "label": "In this lesson",
+     "text": "Identify two funding sources that may fit your business and list what each typically asks for, such as a business plan, financial statements or a credit review. Then contact a free advising resource (SBDC or SCORE) to schedule a consultation."
+    },
+    {
+     "label": "Deliverable",
+     "text": "Funding Pathways Worksheet, saved in your portfolio."
+    },
+    {
+     "label": "Builds on",
+     "text": "Business Credit Education and your Business Credit Action Plan from Week 16."
+    }
    ]
   },
   {
@@ -437,6 +466,20 @@
    "lesson_number": 3,
    "verification_required": false,
    "content_status": "existing"
+  },
+  {
+   "id": "lesson-2202889294",
+   "title": "Your 24-Week Roadmap",
+   "step": "start",
+   "week": 0,
+   "delivery_type": "reading_resource",
+   "required": true,
+   "pacing": "self_paced",
+   "kajabi_lesson_id": 2202889294,
+   "lesson_number": null,
+   "verification_required": false,
+   "content_status": "existing",
+   "note": "Draft in Kajabi until the owner approves publishing."
   },
   {
    "id": "lesson-2201899237",
