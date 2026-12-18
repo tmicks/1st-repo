@@ -72,7 +72,7 @@ There is no database. `roadmap.json` follows the section 12 entities (steps, wee
 ## 9. EEP → EEC pathway status — Awaiting authorization
 
 - The roadmap data uses **EEP → EEC** (week 21 EEP, week 22 EEC) and marks the pathway optional.
-- The live Kajabi module is titled "OPTIONAL SPECIALIZATION — EEC → EEP: …", and lesson 89 (2201899357) is titled "Your EEC → EEP Business Development Roadmap". These conflict with section 5. Renaming them changes live titles and needs your approval.
+- The live Kajabi module is titled "OPTIONAL SPECIALIZATION — EEC → EEP: …", lesson 89 (2201899357) is titled "Your EEC → EEP Business Development Roadmap", and lesson 3 "How The Legacy Blueprint Works" (2201899236) lists "Optional — EEC → EEP". These conflict with section 5. Renaming them changes live titles and needs your approval.
 - Week split note: lessons 84 (Contractor Development) and 86–89 were placed in the EEC week. Please confirm this matches how the programs work.
 
 ## 10. Testing — Completed & tested (repo only)
@@ -95,3 +95,7 @@ There is no database. `roadmap.json` follows the section 12 entities (steps, wee
 - **Option A (all in Kajabi, recommended for now):** publish a roadmap lesson in START HERE, add delivery labels to lesson titles or descriptions, add the new supplemental lessons as drafts for review, and use staff tags for attendance and verification. Fast, no new system; limits: no automatic weekly % or student-visible statuses.
 - **Option B (separate web app):** a small app with student login, the dashboard, checklist and staff verification, seeded from `roadmap.json`. It needs hosting, a database, a privacy review and a way to read Kajabi completion.
 - **Option C:** A now, B later. `roadmap.json` is built to serve both.
+
+## Decision log
+
+- 2026-12-18: Owner chose **Option C** (Option A in Kajabi now, Option B app later). Phase 2 prep started: `program/render_roadmap_lesson.py` builds the student roadmap lesson (`program/kajabi/roadmap-lesson.html`) from `roadmap.json`, and `docs/staff-progress-tracking-plan.md` proposes staff tags. Neither is live yet; both are awaiting authorization.
