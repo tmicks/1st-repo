@@ -14,19 +14,26 @@ Approved by the owner on 2026-12-18. Site: LegacyWork (2148887009). Course: The 
 
 **Checked after the changes:** the whole course was compared with a copy taken just before. 105 items before and 106 after. The only differences are the 4 changes above. Every other title, position, publishing state, image and quiz is the same. Contacts and student records were not touched.
 
-## Not changed (still say "EEC → EEP"; outside the approved scope)
+## Second wording fix (approved 2026-12-18: "Fix other mentions")
 
-| Lesson | Where |
-|---|---|
-| 2201899357 Your EEP → EEC Business Development Roadmap | Body: the heading at the top and 2 more mentions (now different from its new title) |
-| 2202629746 Your Program & Support | Body: "an optional specialization (EEC → EEP)" |
-| 2201899239 Your Legacy Blueprint Portfolio | Body: "Optional: EEC → EEP Business Development Roadmap" |
-| 2201899341 Economic Opportunity Plan | Body: "the optional EEC → EEP specialization" |
-| 2201899358 Assemble Your Legacy Blueprint | Body: "Optional: EEC → EEP Business Development Roadmap" |
+Only the text "EEC → EEP" was changed to "EEP → EEC". Nothing else in these lessons was changed.
+
+| Lesson | Kajabi location | Mentions changed |
+|---|---|---|
+| 2202629746 Your Program & Support | START HERE | 1 ("an optional specialization (EEP → EEC)") |
+| 2201899239 Your Legacy Blueprint Portfolio | START HERE | 1 (portfolio list) |
+| 2201899341 Economic Opportunity Plan | BUILD → BUILD Checkpoint: Deliverables | 1 ("Your action" paragraph) |
+| 2201899357 Your EEP → EEC Business Development Roadmap | Optional specialization | 3 (heading, template title, deliverable) |
+| 2201899358 Assemble Your Legacy Blueprint | COMPLETE YOUR LEGACY BLUEPRINT | 1 (portfolio list) |
+
+Lesson 89 also says "EEP/EEC criteria". That is already in the right order, so it was left as is.
+
+**Checked after the change:** a search of every course on the site finds no "EEC → EEP" (in plain text or HTML-encoded form). Each lesson's text matches what was intended, with only the lines listed above changed. All 106 items keep their titles, positions, publishing states and images. "Your 24-Week Roadmap" is still a draft.
 
 ## Repository files
 
-- `program/kajabi/backups/eep-eec-rename-before-2026-12-18.json` — module title, lesson titles and full bodies of lessons 3 and 89 from before the change, for rollback.
+- `program/kajabi/backups/eep-eec-rename-before-2026-12-18.json` — module title, lesson titles and full bodies of lessons 3 and 89 from before the first change, for rollback.
+- `program/kajabi/backups/eep-eec-rename-2-before-2026-12-18.json` — full bodies of the 5 lessons from before the second change, for rollback.
 - `program/build_roadmap.py`, `program/roadmap.json` — lesson 89 title updated; orientation week title tidied.
 - `program/render_roadmap_lesson.py`, `program/kajabi/roadmap-lesson.html`, `program/kajabi/PREVIEW-roadmap-lesson.html` — the lesson body as published to the draft.
 - `docs/staff-progress-tracking-plan.md`, `docs/blended-learning-phase1-plan.md` — status updated.
