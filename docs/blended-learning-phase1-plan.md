@@ -84,7 +84,7 @@ There is no database. `roadmap.json` follows the section 12 entities (steps, wee
 ## 11. Outstanding issues
 
 1. **Architecture decision (A, B or C)** is needed before Phases 2–6.
-2. **Explanations conflict:** section 11 requires an explanation after submission, but on 2026-12-17 you chose to skip explanations. Nothing was changed.
+2. ~~**Explanations conflict**~~ **Resolved 2026-12-22:** the owner confirmed explanations stay skipped. This is an approved exception to section 11 ("Explanation after submission"). The 12 quizzes are unchanged, students see their score and can retake each quiz, and the explanations stay in `quizzes/knowledge-checks.json` in case they're wanted later.
 3. **Quiz score check:** Demo Student's first attempt (B, C, A) showed 0%, where 67% was expected. Recheck recommended.
 4. Kajabi API access to student progress is not verified.
 5. 45 new activities need content written and approved.
@@ -101,3 +101,4 @@ There is no database. `roadmap.json` follows the section 12 entities (steps, wee
 - 2026-12-18: Owner chose **Option C** (Option A in Kajabi now, Option B app later). Phase 2 prep started: `program/render_roadmap_lesson.py` builds the student roadmap lesson (`program/kajabi/roadmap-lesson.html`) from `roadmap.json`, and `docs/staff-progress-tracking-plan.md` proposes staff tags. Neither is live yet; both are awaiting authorization.
 - 2026-12-18: Owner approved three changes, and all three were made and checked. See `docs/kajabi-change-report-2026-12-18.md`. (1) "Your 24-Week Roadmap" was added as an unpublished draft. (2) 5 staff tags were created and assigned to no one. (3) "EEC → EEP" was changed to "EEP → EEC" in the module title, lesson 89's title and lesson 3.
 - 2026-12-22: "Your 24-Week Roadmap" (2202889294) was **published** with owner authorization after two review rounds. See `docs/roadmap-lesson-revision-1-report.md`.
+- 2026-12-22: Owner confirmed **quiz explanations stay skipped** (approved exception to section 11). No quiz was changed.
