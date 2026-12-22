@@ -1,6 +1,6 @@
 # Placeholder images: proposed plan (2026-12-22)
 
-**Status: proposed, awaiting your approval. Nothing is attached yet.**
+**Status (2026-12-22):** the owner approved this plan, then narrowed it to the 6 empty lessons in 1–29. Those 6 are attached (see `docs/lesson-image-status.md`), along with 2 test placements (the Module 1: Understanding Money cover and Quiz: Understanding Money). The rest of this table is **on hold**.
 
 Fills every empty image spot with a photo already in the Kajabi media library, until your new uploads replace them. The 23 lesson images attached on 2026-12-17 stay as they are. Not used: the reference collages, the logos, and the *Strategic Study with Open Bible* homepage photo. Using a homepage photo here doesn't change the homepage.
 

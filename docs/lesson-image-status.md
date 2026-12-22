@@ -32,12 +32,21 @@ Attached as each lesson's image (Kajabi lesson `poster_image`) on 2026-12-17, af
 
 **Uploaded but not used:** Focused Library Study Session (6623082).
 
-**Lessons in the first 29 with no image yet:**
-- How Money Works
-- Income and Expenses
-- Banking Fees
-- Financial Priorities
-- Knowledge Check: Budgeting and Cash Flow
-- Knowledge Check: Savings and Goals
+## Added 2026-12-22: placeholders for the 6 gaps in lessons 1–29 (owner approved)
 
-**Still to do (checked 2026-12-22):** 71 lessons. These are the 6 above, lessons 30–93, and the new *Your 24-Week Roadmap* lesson. No new photos were uploaded after 2026-12-17. The numbered list with `photo-NN` file names is in `docs/lesson-image-photo-list.md`.
+These reuse photos already in the library, until the owner's new photos replace them. Kajabi confirmed each one on its where-used page.
+
+| Lesson | Lesson ID | Image (placeholder) | Media ID |
+|---|---|---|---|
+| How Money Works | 2201899249 | Knowledge Check_ Understanding Money | 6621726 |
+| Income and Expenses | 2201899250 | Tracking Expenses Workspace | 6621736 |
+| Banking Fees | 2201899256 | Luxury Black-and-Gold Office Desk | 6621956 |
+| Financial Priorities | 2201899262 | Focused Woman Planning at Home | 6623086 |
+| Knowledge Check: Budgeting and Cash Flow | 2201899263 | Focused Library Study Session | 6623082 |
+| Knowledge Check: Savings and Goals | 2201899268 | Focused Library Study Session | 6623082 |
+
+Lessons 1–29 now all have an image.
+
+**Two test placements made the same day, before the owner narrowed the scope to these 6 lessons:** *Grocery Choices* (6623087) was set as the cover of the **Module 1: Understanding Money** submodule (2161111460) and the image of **Quiz: Understanding Money** (2202846786). Both are still in place, pending the owner's decision.
+
+**Still to do:** 65 lessons (lessons 30–93 and *Your 24-Week Roadmap*), 20 module covers and 11 quizzes. No new photos were uploaded after 2026-12-17. The numbered list with `photo-NN` file names is in `docs/lesson-image-photo-list.md`.
