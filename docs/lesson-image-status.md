@@ -40,4 +40,4 @@ Attached as each lesson's image (Kajabi lesson `poster_image`) on 2026-12-17, af
 - Knowledge Check: Budgeting and Cash Flow
 - Knowledge Check: Savings and Goals
 
-**Still to do:** lessons 30–93. Name files `photo-NN` before uploading so they can be matched without asking.
+**Still to do (checked 2026-12-22):** 71 lessons. These are the 6 above, lessons 30–93, and the new *Your 24-Week Roadmap* lesson. No new photos were uploaded after 2026-12-17. The numbered list with `photo-NN` file names is in `docs/lesson-image-photo-list.md`.
