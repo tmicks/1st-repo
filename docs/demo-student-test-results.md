@@ -43,7 +43,7 @@ The owner took **Quiz: Understanding Money** while signed in as Demo Student (co
 
 | Check | Expected | Result | Status |
 |---|---|---|---|
-| Attempt 1: answers B, C, A (2 of 3 right) | 67%, not passed | **0%** | ⚠️ Needs a recheck (see below) |
+| Attempt 1: answers B, C, A (2 of 3 right) | 67%, not passed | **0%** | Rechecked 2026-12-22: ✅ 67% (see below) |
 | Feedback after submitting | Correct answer and explanation shown | No explanations, because none were entered in the quiz | Owner decided on 2026-12-17 to skip explanations. Students see their score only. Explanations stay in the setup sheet in case they're wanted later |
 | Retake allowed | Yes | Yes | ✅ |
 | Attempt 2: answers B, C, B | 100%, passed | 100% | ✅ |
@@ -55,4 +55,6 @@ The owner took **Quiz: Understanding Money** while signed in as Demo Student (co
 - Kajabi shows 0% for any failed attempt.
 - Q1 or Q2 has its correct answer marked differently in Kajabi.
 
-Attempt 2 scored 100% with B and C on Q1 and Q2, so the third reason is unlikely. To recheck, retake once with B, C, A and see whether it shows 67%.
+Attempt 2 scored 100% with B and C on Q1 and Q2, so the third reason is unlikely.
+
+**Recheck (2026-12-22), resolved.** The owner took Quiz: Understanding Money again as Demo Student, choosing answers by their text: the correct answers to Q1 and Q2, and "Plan, Budget, Spend, Save" (wrong) for Q3. Result, as the owner reported it: **67%, not passed**. Answer order was the same as the setup sheet (not shuffled), and a retake was offered. Partial scoring, the 100% pass mark and retakes all work. The 0% on 2026-12-17 was not reproduced; it was most likely a different answer chosen by mistake. No quiz settings were changed.

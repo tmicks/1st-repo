@@ -85,7 +85,7 @@ There is no database. `roadmap.json` follows the section 12 entities (steps, wee
 
 1. **Architecture decision (A, B or C)** is needed before Phases 2–6.
 2. ~~**Explanations conflict**~~ **Resolved 2026-12-22:** the owner confirmed explanations stay skipped. This is an approved exception to section 11 ("Explanation after submission"). The 12 quizzes are unchanged, students see their score and can retake each quiz, and the explanations stay in `quizzes/knowledge-checks.json` in case they're wanted later.
-3. **Quiz score check:** Demo Student's first attempt (B, C, A) showed 0%, where 67% was expected. Recheck recommended.
+3. ~~**Quiz score check:**~~ **Resolved 2026-12-22 (B, C, A now shows 67%, not passed).** Demo Student's first attempt (B, C, A) showed 0%, where 67% was expected. Recheck recommended.
 4. Kajabi API access to student progress is not verified.
 5. 45 new activities need content written and approved.
 6. Session dates and locations are needed from the Finance Team and Legacy Work Connect.
@@ -102,3 +102,4 @@ There is no database. `roadmap.json` follows the section 12 entities (steps, wee
 - 2026-12-18: Owner approved three changes, and all three were made and checked. See `docs/kajabi-change-report-2026-12-18.md`. (1) "Your 24-Week Roadmap" was added as an unpublished draft. (2) 5 staff tags were created and assigned to no one. (3) "EEC → EEP" was changed to "EEP → EEC" in the module title, lesson 89's title and lesson 3.
 - 2026-12-22: "Your 24-Week Roadmap" (2202889294) was **published** with owner authorization after two review rounds. See `docs/roadmap-lesson-revision-1-report.md`.
 - 2026-12-22: Owner confirmed **quiz explanations stay skipped** (approved exception to section 11). No quiz was changed.
+- 2026-12-22: Quiz score recheck passed: 67%, not passed, same answer order, retake offered. No quiz was changed.
