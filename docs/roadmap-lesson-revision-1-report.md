@@ -64,3 +64,14 @@ Requested: add the following sentence to Weeks 5 and 17 only. "These supplementa
 - **Whole course read back:** 106 items. The draft is the only item that differs from the previous read-back. All modules, other lessons, quizzes, positions and publishing states are unchanged.
 - The draft is still **unpublished**, with the same title and position.
 - The preview has no sideways scrolling at phone and desktop widths.
+
+---
+
+# Published (2026-12-22)
+
+On 2026-12-22 the owner authorized publishing ("Publish roadmap lesson").
+
+- **Before publishing:** the live draft still exactly matched the approved revision 2 text (`program/kajabi/roadmap-lesson.html`). The rest of the course matched the 2026-12-18 read-back.
+- **Change:** the publishing status of *Your 24-Week Roadmap* (2202889294) went from draft to **published**. The lesson text was not re-sent and did not change.
+- **Checked after publishing:** whole course read back, 106 items. The only difference is that lesson's publishing status. It is 4th in START HERE, right after "How The Legacy Blueprint Works", and all 7 START HERE lessons are published. Nothing else changed (other lessons, quizzes, modules, positions, tags, contacts).
+- The course has 1 member (the Demo Student test account). No students were enrolled and no emails were sent.

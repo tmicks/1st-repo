@@ -100,3 +100,4 @@ There is no database. `roadmap.json` follows the section 12 entities (steps, wee
 
 - 2026-12-18: Owner chose **Option C** (Option A in Kajabi now, Option B app later). Phase 2 prep started: `program/render_roadmap_lesson.py` builds the student roadmap lesson (`program/kajabi/roadmap-lesson.html`) from `roadmap.json`, and `docs/staff-progress-tracking-plan.md` proposes staff tags. Neither is live yet; both are awaiting authorization.
 - 2026-12-18: Owner approved three changes, and all three were made and checked. See `docs/kajabi-change-report-2026-12-18.md`. (1) "Your 24-Week Roadmap" was added as an unpublished draft. (2) 5 staff tags were created and assigned to no one. (3) "EEC → EEP" was changed to "EEP → EEC" in the module title, lesson 89's title and lesson 3.
+- 2026-12-22: "Your 24-Week Roadmap" (2202889294) was **published** with owner authorization after two review rounds. See `docs/roadmap-lesson-revision-1-report.md`.
