@@ -22,7 +22,7 @@ All four:
 
 **Email content.** The full text is in each automation; open it in Kajabi to read.
 - **Welcome email:**
-  - Login link (taurean-mickens.mykajabi.com/login) and password setup through Kajabi's access email.
+  - Login link (www.legacywork.org/login) and password setup through Kajabi's access email.
   - Find the course; start with START HERE → *Your Program & Support*.
   - **Mark As Complete** at the top of each lesson.
   - The THINK → ESTABLISH → BUILD → OWN path.
@@ -92,7 +92,7 @@ The test in §E step 3 shows definitively whether Kajabi sends or skips the welc
 | 2 | 🖱️ You | Contacts → Demo Student → **Grant Offer → In-House Enrollment**, with the access email **on**. | The grant appears on the contact. |
 | 3 | You → me | Check the Demo Student inbox. | ✔ Kajabi access email arrives. ✔/✘ Welcome email: arrives if Kajabi sends to unsubscribed contacts; otherwise it's skipped (§B). Tell me, and I'll read the contact's activity log to confirm exactly what happened. |
 | 4 | Me | Read Demo Student's tags. | ✔ `In-House Student`, `LW Status: Active`. ✘ No Staff Verified tags. |
-| 5 | 🖱️ You | Use the access email to set a password. Log in at taurean-mickens.mykajabi.com/login in a private window. | ✔ The Legacy Blueprint is in the library. |
+| 5 | 🖱️ You | Use the access email to set a password. Log in at www.legacywork.org/login in a private window. | ✔ The Legacy Blueprint is in the library. |
 | 6 | 🖱️ You | Open the course → START HERE. | ✔ *Your Program & Support* is the 2nd lesson. ✔ Content displays. ✔ **Mark As Complete** button at the top. |
 | 7 | 🖱️ You | Mark 2–3 START HERE lessons complete. | ✔ The progress bar in the sidebar moves. |
 | 8 | 🖱️ You | Open **Personal Financial Action Plan** (THINK Checkpoint) → Mark As Complete. | THINK automation fires. |

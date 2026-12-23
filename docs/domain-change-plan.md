@@ -1,6 +1,8 @@
 # Domain change: taurean-mickens.mykajabi.com → www.legacywork.org
 
-**Status (2026-12-23):** the owner bought **legacywork.org**. It isn't connected to Kajabi yet, and **no links have been changed**. Links get updated only after www.legacywork.org opens the site and the login page. Changing them earlier would break them.
+**Status (2026-12-23): switched.** The owner connected legacywork.org with Kajabi's nameservers. Kajabi now reports the site address as `https://www.legacywork.org`. All the places below were updated and re-read the same day. A course search finds 0 matches for the old address. Backup and revert table: `program/kajabi/backups/domain-switch-2026-12-23.md`.
+
+**Not verified from here:** whether the domain loads in a browser. This environment can't resolve outside hosts, so the owner checks it on their phone. The owner's subdomain change (Settings → Site Details) isn't confirmed either.
 
 ## Owner steps (Kajabi admin and registrar; my tools can't do these)
 1. Kajabi **Settings → Domain → Use a custom domain** → `www.legacywork.org`. Add the DNS records Kajabi shows at the registrar. Forward the bare `legacywork.org` to `https://www.legacywork.org` if Kajabi's instructions say to. Then click **Verify**.
@@ -13,7 +15,7 @@
 | 1 | Automation **In-House: Welcome on Access Granted** (3033341), email step | Published; sends on every in-house grant | Login link | Covered: in-house, needed before enrollment |
 | 2 | Lesson **Your Program & Support** (2202629746), START HERE | Published | Login address in text | Covered: in-house |
 | 3 | Lesson **Claim Your Credit** (2202163865), Session Credit course | Published | Site address in text | Covered: in-house course content |
-| 4 | Automation **Lead Nurture – Legacy Readiness Checklist** (1739358), 3 emails | Published (public marketing) | 1 site link, 2 checkout links | **Approved 2026-12-23** (links only) |
+| 4 | Automation **Lead Nurture – Legacy Readiness Checklist** (1739358), 3 emails | Published (public marketing) | 1 site link (email 2), 2 checkout links (emails 5 and 6) | **Approved 2026-12-23** (links only) |
 | 5 | Offer **The Legacy Blueprint** (2151535227), thank-you message | Published (public sales) | Login link, add-on checkout link | **Approved 2026-12-23** (links only) |
 | 6 | Draft automations: Buyer Welcome (1739359, 1739360) | Drafts, don't send | Check and update if they contain it | Draft only |
 | 7 | Repo docs and marketing kit (`docs/*.md`, `marketing/*.md`) | n/a | Old address | n/a |

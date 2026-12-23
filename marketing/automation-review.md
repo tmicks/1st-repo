@@ -137,7 +137,7 @@ Every email:
 > Welcome. We're honored you're building your legacy with us.
 >
 > **Start here**
-> 1. Log in at taurean-mickens.mykajabi.com/login
+> 1. Log in at www.legacywork.org/login
 > 2. Open The Legacy Blueprint in your library
 > 3. Complete the **START HERE** module, including the Financial Intelligence Assessment
 > 4. Block two 45–60 minute sessions on your calendar each week
@@ -179,7 +179,7 @@ Every email:
 > **How to claim credit**
 > 1. Attend the full session for a Legacy Blueprint module
 > 2. Write down the session verification code your facilitator shares
-> 3. Within 7 days, submit it at taurean-mickens.mykajabi.com/session-credit
+> 3. Within 7 days, submit it at www.legacywork.org/session-credit
 > 4. After we confirm, mark that module's lessons complete in The Legacy Blueprint
 >
 > Upcoming sessions will be announced by email and in your member portal.

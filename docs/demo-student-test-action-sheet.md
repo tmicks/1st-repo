@@ -31,7 +31,7 @@ Updated 2026-12-09 with your approved decisions. **🖱️ = you do this in Kaja
 >
 > **To get started:**
 > 1. Use the button above to set your password (first time only).
-> 2. After that, log in any time at **taurean-mickens.mykajabi.com/login** with this email address.
+> 2. After that, log in any time at **www.legacywork.org/login** with this email address.
 > 3. Open your library to find everything you have access to.
 >
 > **Need help?** Reply to this email, and the Legacy Work team will help you.
@@ -85,7 +85,7 @@ Re-read 2026-12-09:
 | 2 | 🖱️ You | Automations → open each of the four **"In-House:"** automations → **Publish**. | All four show Published |
 | 3 | 🖱️ You | Contacts → **Demo Student** → **Grant Offer** → **In-House Enrollment**, with **send email checked**. | The grant appears on the contact |
 | 4 | 🖱️ You | In the Demo Student inbox, open the access email. | It arrives with the new general wording |
-| 5 | 🖱️ You | Set the password. In a **private window**, log in at taurean-mickens.mykajabi.com/login. | The Legacy Blueprint is in the library |
+| 5 | 🖱️ You | Set the password. In a **private window**, log in at www.legacywork.org/login. | The Legacy Blueprint is in the library |
 | 6 | 🖱️ You | Open **START HERE**. | *Your Program & Support* is the 2nd lesson; **Mark As Complete** is at the top |
 | 7 | 🖱️ You | Mark *Welcome to Legacy Work* and *Your Program & Support* complete. | The sidebar progress moves |
 | 8 | 🖱️ You | Mark complete: **Personal Financial Action Plan** → **Financial Stability Action Plan** → **Economic Opportunity Plan**. | No errors |

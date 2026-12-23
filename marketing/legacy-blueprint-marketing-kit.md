@@ -5,9 +5,9 @@
 **Framework:** THINK · ESTABLISH · BUILD · OWN
 
 **Links**
-- Website / sales page: https://taurean-mickens.mykajabi.com
-- Enroll ($1,800 × 3): https://taurean-mickens.mykajabi.com/offers/N2zwYkX6/checkout
-- Session Credit add-on ($49/mo): https://taurean-mickens.mykajabi.com/offers/rCbMZDcS/checkout
+- Website / sales page: https://www.legacywork.org
+- Enroll ($1,800 × 3): https://www.legacywork.org/offers/N2zwYkX6/checkout
+- Session Credit add-on ($49/mo): https://www.legacywork.org/offers/rCbMZDcS/checkout
 - Free checklist (lead magnet): homepage, "Get the Free Checklist" section
 
 **Compliance line (use on ads and long posts):** *Educational program. Does not guarantee loan approval, housing, credit score changes or business outcomes.*

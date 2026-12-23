@@ -16,7 +16,7 @@
 | Kajabi integration code | **None.** All Kajabi work so far went through the Kajabi connector (admin API) in Claude sessions. |
 | Other repositories | `tmicks/LOZTI-LMS` (Lights of Zion apprenticeship PDFs and logos only, no code) and `tmicks/Jarvis` (unrelated). |
 
-**The whole Legacy Work platform today is the Kajabi site** "LegacyWork" (taurean-mickens.mykajabi.com).
+**The whole Legacy Work platform today is the Kajabi site** "LegacyWork" (www.legacywork.org).
 
 ### What Kajabi already provides
 | Feature | Current state |
