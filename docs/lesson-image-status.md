@@ -53,4 +53,4 @@ Lessons 1–29 now all have an image.
 
 30 lessons, including *Your 24-Week Roadmap*, now use the owner's new photos. Full table: `docs/lesson-image-batch2-plan.md`.
 
-**Still to do:** 35 lessons (30–33, 37–40, 42–49, 51–56, 58, 60, 62–67, 85, 89–92), 20 module covers and 11 quizzes. No new photos were uploaded after 2026-12-17. The numbered list with `photo-NN` file names is in `docs/lesson-image-photo-list.md`.
+**Still to do:** 35 lessons (30–33, 37–40, 42–49, 51–56, 58, 60, 62–67, 85, 89–92), 20 module covers and 11 quizzes. A second set of photos was uploaded 2026-12-22 and attached 2026-12-23. The numbered list with `photo-NN` file names is in `docs/lesson-image-photo-list.md`.
