@@ -13,8 +13,10 @@ Names and emails are kept in Kajabi only, not in this repository.
 - **Claude:** added the tag **In-House Cohort 2026-01** to all 15 (each call succeeded; re-read on the first and last record). The tag filter in contact search still showed 0 right afterward, which is index lag.
 - **Verified:** 15 new contacts. Each has both offer grants, *In-House Student*, *LW Status: Active* and the cohort tag.
 
+- **Paid-offer grant removed (owner approved, 23:17 UTC):** Claude revoked the import's grant of *The Legacy Blueprint* paid offer on all 15 (15 of 15 calls returned status revoked, "No email was sent"). Re-read on the first and last record: paid grant revoked, *In-House Enrollment* still active, course access to The Legacy Blueprint still present.
+
 ## Open items (awaiting owner decision)
-1. Revoke the paid-offer grant on the 15. Course access stays through In-House Enrollment, and revoking sends no email.
+1. ~~Revoke the paid-offer grant on the 15.~~ Done 2026-12-23.
 2. Subscription status: keep it only if consent is documented. Otherwise the owner decides whether to unsubscribe them (Claude doesn't change it without approval).
 3. Full names: last names need to move from the custom field into the contact name, in Kajabi admin or with a careful re-import.
 4. Still waiting: Keilin Sutton (email to confirm), David Jones Sr. and Terrel Pitchford (no email), 9 more students (go-ahead).
