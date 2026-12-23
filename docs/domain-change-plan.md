@@ -2,7 +2,7 @@
 
 **Status (2026-12-23): switched.** The owner connected legacywork.org with Kajabi's nameservers. Kajabi now reports the site address as `https://www.legacywork.org`. All the places below were updated and re-read the same day. A course search finds 0 matches for the old address. Backup and revert table: `program/kajabi/backups/domain-switch-2026-12-23.md`.
 
-**Not verified from here:** whether the domain loads in a browser. This environment can't resolve outside hosts, so the owner checks it on their phone. The owner's subdomain change (Settings → Site Details) isn't confirmed either.
+**Browser check:** on the first try (2026-12-23) the domain didn't load because DNS was still spreading. The owner then confirmed the same day that www.legacywork.org works. This environment can't reach outside hosts, so the owner's check is the browser verification. The owner's subdomain change (Settings → Site Details) isn't confirmed either.
 
 ## Owner steps (Kajabi admin and registrar; my tools can't do these)
 1. Kajabi **Settings → Domain → Use a custom domain** → `www.legacywork.org`. Add the DNS records Kajabi shows at the registrar. Forward the bare `legacywork.org` to `https://www.legacywork.org` if Kajabi's instructions say to. Then click **Verify**.
