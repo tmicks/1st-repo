@@ -49,4 +49,8 @@ Lessons 1–29 now all have an image.
 
 **Two test placements made the same day, before the owner narrowed the scope to these 6 lessons:** *Grocery Choices* (6623087) was set as the cover of the **Module 1: Understanding Money** submodule (2161111460) and the image of **Quiz: Understanding Money** (2202846786). Both are still in place, pending the owner's decision.
 
-**Still to do:** 65 lessons (lessons 30–93 and *Your 24-Week Roadmap*), 20 module covers and 11 quizzes. No new photos were uploaded after 2026-12-17. The numbered list with `photo-NN` file names is in `docs/lesson-image-photo-list.md`.
+## Added 2026-12-23: batch 2 (owner approved)
+
+30 lessons, including *Your 24-Week Roadmap*, now use the owner's new photos. Full table: `docs/lesson-image-batch2-plan.md`.
+
+**Still to do:** 35 lessons (30–33, 37–40, 42–49, 51–56, 58, 60, 62–67, 85, 89–92), 20 module covers and 11 quizzes. No new photos were uploaded after 2026-12-17. The numbered list with `photo-NN` file names is in `docs/lesson-image-photo-list.md`.

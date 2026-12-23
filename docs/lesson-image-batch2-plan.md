@@ -1,6 +1,6 @@
-# New photos (uploaded 2026-12-22): proposed lesson matches
+# New photos (uploaded 2026-12-22): lesson matches
 
-**Status: awaiting your approval. Nothing is attached yet.**
+**Status: attached 2026-12-23 (owner approved).** All 30 placements were accepted by Kajabi. The media library's usage counts match: each photo is used once, *Capital & Funding Pathways Meeting* twice (lessons 77 and 88, confirmed on its where-used page), and the 4 duplicate copies are unused.
 
 33 files uploaded. 4 are exact duplicates and won't be used: *Collaborative Workshop Bookkeeping* (6775986), *Focused Financial Analysis at a Warm Office Desk* (6775984), *Contractor Reviewing an Invoice at Work* (6775979) and *Capital & Funding Pathways Meeting* (6775889). The other 29 unique photos are matched by name to lessons that have no image yet. *Capital & Funding Pathways Meeting* covers two related lessons (77 and 88).
 
