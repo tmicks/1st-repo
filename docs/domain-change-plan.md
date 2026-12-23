@@ -1,0 +1,27 @@
+# Domain change: taurean-mickens.mykajabi.com → www.legacywork.org
+
+**Status (2026-12-23):** the owner bought **legacywork.org**. It isn't connected to Kajabi yet, and **no links have been changed**. Links get updated only after www.legacywork.org opens the site and the login page. Changing them earlier would break them.
+
+## Owner steps (Kajabi admin and registrar; my tools can't do these)
+1. Kajabi **Settings → Domain → Use a custom domain** → `www.legacywork.org`. Add the DNS records Kajabi shows at the registrar. Forward the bare `legacywork.org` to `https://www.legacywork.org` if Kajabi's instructions say to. Then click **Verify**.
+2. Kajabi **Settings → Site Details → Subdomain**: change `taurean-mickens` to a neutral name, e.g. `legacywork`, so the owner's name doesn't appear in system links either.
+
+## Places with the old address (inventory taken 2026-12-23)
+
+| # | Where | Live? | What changes | Approval |
+|---|---|---|---|---|
+| 1 | Automation **In-House: Welcome on Access Granted** (3033341), email step | Published; sends on every in-house grant | Login link | Covered: in-house, needed before enrollment |
+| 2 | Lesson **Your Program & Support** (2202629746), START HERE | Published | Login address in text | Covered: in-house |
+| 3 | Lesson **Claim Your Credit** (2202163865), Session Credit course | Published | Site address in text | Covered: in-house course content |
+| 4 | Automation **Lead Nurture – Legacy Readiness Checklist** (1739358), 3 emails | Published (public marketing) | 1 site link, 2 checkout links | **Needs separate OK** (public marketing) |
+| 5 | Offer **The Legacy Blueprint** (2151535227), thank-you message | Published (public sales) | Login link, add-on checkout link | **Needs separate OK** (public sales) |
+| 6 | Draft automations: Buyer Welcome (1739359, 1739360) | Drafts, don't send | Check and update if they contain it | Draft only |
+| 7 | Repo docs and marketing kit (`docs/*.md`, `marketing/*.md`) | n/a | Old address | n/a |
+
+Not yet checked: website page and theme content, navigation links, forms. These usually use relative links. I'll scan them before the switch.
+
+## After the switch
+- Check that `https://www.legacywork.org` and `/login` open, and that https works.
+- Update rows 1–3 (and 4–6 if approved). Re-read each one to confirm the new link.
+- Search the courses again for `taurean-mickens`: it should find 0.
+- Then enroll the first 15 students.
